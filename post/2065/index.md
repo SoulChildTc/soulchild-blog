@@ -1,4 +1,4 @@
-# nginx+uwsgi部署django项目
+# Nginx+uwsgi部署django项目
 
 <!--more-->
 ## 1. uwsgi配置文件
@@ -82,6 +82,6 @@ server {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2065/  
 

@@ -1,4 +1,4 @@
-# openvpn仅路由内网
+# Openvpn仅路由内网
 
 <!--more-->
 备忘
@@ -12,6 +12,6 @@ push "route 172.30.0.0 255.255.254.0"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2865/  
 

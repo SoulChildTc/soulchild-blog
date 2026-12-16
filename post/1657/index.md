@@ -1,4 +1,4 @@
-# k8s污点和容忍
+# K8s污点和容忍
 
 <!--more-->
 如果一个节点标记为 Taints ，除非 pod 被标识为可以容忍污点节点，否则该 Taints 节点不会被调度 pod。
@@ -64,6 +64,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1657/  
 

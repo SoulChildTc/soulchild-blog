@@ -1,4 +1,4 @@
-# gradle打包APK,并使用jarsigner签名
+# Gradle打包APK,并使用jarsigner签名
 
 <!--more-->
 1.安装jdk环境
@@ -86,6 +86,6 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore dao_flashcard.k
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1458/  
 

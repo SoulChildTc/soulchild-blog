@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-flannel安装(十二) 
+# Kubernetes 1.20.7 二进制安装-Flannel安装(十二) 
 
 <!--more-->
 
@@ -395,6 +395,6 @@ EOF
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2509/  
 

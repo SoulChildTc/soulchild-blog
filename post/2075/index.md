@@ -1,4 +1,4 @@
-# xpath-基础
+# Xpath-基础
 
 <!--more-->
 ## 一.xpath语法
@@ -76,6 +76,6 @@ if __name__ == '__main__':
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2075/  
 

@@ -1,4 +1,4 @@
-# python-取出中间的文本
+# Python-取出中间的文本
 
 <!--more-->
 ```python
@@ -32,6 +32,6 @@ print(get_mid_str(txt, 'href="', '">'))
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1980/  
 

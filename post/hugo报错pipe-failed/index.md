@@ -24,6 +24,6 @@ sudo sysctl -w kern.maxfilesperproc=65535
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/hugo%E6%8A%A5%E9%94%99pipe-failed/  
 

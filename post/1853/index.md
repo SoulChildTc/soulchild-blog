@@ -1,4 +1,4 @@
-# psql基本命令和常用sql
+# Psql基本命令和常用sql
 
 <!--more-->
 1.连接数据库
@@ -71,6 +71,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1853/  
 

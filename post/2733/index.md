@@ -1,4 +1,4 @@
-# moment获取各种时间
+# Moment获取各种时间
 
 <!--more-->
 ### 1.获取当前月份的第一天&最后一天
@@ -29,6 +29,6 @@ moment().add(-1,'days').format('YYYY-MM-DD')
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2733/  
 

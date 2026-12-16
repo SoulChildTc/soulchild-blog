@@ -1,4 +1,4 @@
-# k8s使用pod hook钩子函数
+# K8s使用pod Hook钩子函数
 
 <!--more-->
 ### 1.postStart
@@ -56,6 +56,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1507/  
 

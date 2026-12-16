@@ -159,6 +159,6 @@ func main() {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/go%E5%8F%8D%E5%B0%84%E4%B9%8Btypeof/  
 

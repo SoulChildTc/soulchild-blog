@@ -1,4 +1,4 @@
-# zk客户端报错Invalid config event received
+# Zk客户端报错Invalid Config Event Received
 
 
 <!--more-->
@@ -36,6 +36,6 @@ server.3=zk3.pulsar.ops.cn:2888:3888;2181
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/685869310/  
 

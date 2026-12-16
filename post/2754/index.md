@@ -1,4 +1,4 @@
-# java static关键字
+# Java Static关键字
 
 <!--more-->
 - static可以用来修饰属性、方法、代码块(可以称为静态属性、静态方法、静态代码块)
@@ -15,6 +15,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2754/  
 

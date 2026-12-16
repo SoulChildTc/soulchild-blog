@@ -1,4 +1,4 @@
-# php编译扩展
+# Php编译扩展
 
 <!--more-->
 cd /server/packages/php-5.6.40/ext/gettext
@@ -25,6 +25,6 @@ extension=gettext.so
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1399/  
 

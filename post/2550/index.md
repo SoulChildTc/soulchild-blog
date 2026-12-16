@@ -1,4 +1,4 @@
-# k8s 配置kubecolor高亮显示
+# K8s 配置kubecolor高亮显示
 
 <!--more-->
 ### bash配置
@@ -36,6 +36,6 @@ EOF
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2550/  
 

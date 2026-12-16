@@ -1,4 +1,4 @@
-# git记住账号密码
+# Git记住账号密码
 
 <!--more-->
 <pre class="line-numbers" data-start="1"><code class="language-bash">设置记住密码（默认15分钟）
@@ -19,6 +19,6 @@ git config --system --unset credential.helper
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1337/  
 

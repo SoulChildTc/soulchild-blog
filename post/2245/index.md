@@ -1,4 +1,4 @@
-# ELK-filebeat安装和简介(一)
+# ELK-Filebeat安装和简介(一)
 
 <!--more-->
 更多安装方式：https://www.elastic.co/guide/en/beats/filebeat/6.8/filebeat-installation.html
@@ -68,6 +68,6 @@ Filebeat保证事件将被投递到配置的输出中至少一次，并且不会
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2245/  
 

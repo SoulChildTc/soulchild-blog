@@ -1,4 +1,4 @@
-# mysql5.7.20编译安装
+# Mysql5.7.20编译安装
 
 <!--more-->
 安装包下载地址：https://cdn.mysql.com/archives/mysql-5.7/mysql-boost-5.7.20.tar.gz
@@ -122,6 +122,6 @@ mysqladmin -S /tmp/mysql.sock -uroot password 'mima'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/870/  
 

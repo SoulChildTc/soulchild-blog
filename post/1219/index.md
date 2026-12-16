@@ -1,4 +1,4 @@
-# php5.6.40编译安装
+# Php5.6.40编译安装
 
 <!--more-->
 ```bash
@@ -34,6 +34,6 @@ systemctl start php-fpm
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1219/  
 

@@ -13,6 +13,6 @@ RUN apk add mkfontscale mkfontdir && cd /usr/share/fonts;mkfontscale && cd /usr/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1930/  
 

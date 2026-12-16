@@ -1,4 +1,4 @@
-# terraform学习(一)
+# Terraform学习(一)
 
 <!--more-->
 Providers: 提供与不同云厂商的交互
@@ -106,6 +106,6 @@ terraform apply
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2818/  
 

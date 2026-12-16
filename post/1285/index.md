@@ -1,4 +1,4 @@
-# mongodb复制集
+# Mongodb复制集
 
 <!--more-->
 单机部署4实例：
@@ -174,6 +174,6 @@ repl_1:PRIMARY&gt;</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1285/  
 

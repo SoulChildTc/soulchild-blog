@@ -1,4 +1,4 @@
-# ansible使用剧本时卡死解决方法
+# Ansible使用剧本时卡死解决方法
 
 <!--more-->
 修改配置文件/etc/ansible/ansible.cfg
@@ -10,6 +10,6 @@ gathering = explicit
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/264/  
 

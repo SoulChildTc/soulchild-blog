@@ -1,4 +1,4 @@
-# pgsql 设置监听地址提供外部访问
+# Pgsql 设置监听地址提供外部访问
 
 <!--more-->
 认证方式说明：
@@ -33,6 +33,6 @@ pg_ctl start -D /data/postgresql/ -s -w -t 300
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1385/  
 

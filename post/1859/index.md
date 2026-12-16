@@ -1,4 +1,4 @@
-# pgsql9.4主备配置
+# Pgsql9.4主备配置
 
 <!--more-->
 ## 准备2台pgsql
@@ -166,6 +166,6 @@ select * from public.user;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1859/  
 

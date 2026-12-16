@@ -42,6 +42,6 @@ ERRO[2020-06-24T13:49:28.209961851+08:00] containerd did not exit successfully  
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1841/  
 

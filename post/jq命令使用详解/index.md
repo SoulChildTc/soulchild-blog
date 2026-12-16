@@ -355,6 +355,6 @@ echo '{"foo": 42, "bar": "something else", "baz": true}' | jq '.foo, .bar'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/jq%E5%91%BD%E4%BB%A4%E4%BD%BF%E7%94%A8%E8%AF%A6%E8%A7%A3/  
 

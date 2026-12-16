@@ -1,4 +1,4 @@
-# docker可以pull镜像，但是k8s不能pull，配置私有仓库secret
+# Docker可以pull镜像，但是k8s不能pull，配置私有仓库secret
 
 <!--more-->
 由于仓库需要认证的原因，所以需要k8s生成secret：
@@ -41,6 +41,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1121/  
 

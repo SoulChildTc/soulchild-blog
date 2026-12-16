@@ -1,4 +1,4 @@
-# docker快速运行mysql5.7.20
+# Docker快速运行mysql5.7.20
 
 <!--more-->
 懒病:
@@ -9,6 +9,6 @@ docker run -d -p3306:3306 --name mysqld -e MYSQL_ROOT_PASSWORD=123456 -v /mysql-
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2416/  
 

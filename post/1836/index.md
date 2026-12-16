@@ -1,4 +1,4 @@
-# helm模板开发-NOTES.txt文件和子chart(六)
+# Helm模板开发-NOTES.txt文件和子chart(六)
 
 <!--more-->
 ## NOTES.txt
@@ -143,6 +143,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1836/  
 

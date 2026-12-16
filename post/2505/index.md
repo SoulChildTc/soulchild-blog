@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-kube-proxy安装(十一)
+# Kubernetes 1.20.7 二进制安装-Kube-Proxy安装(十一)
 
 <!--more-->
 ### 一、安装kubelet
@@ -127,6 +127,6 @@ for i in 201 202 203 210 211 212;do echo -e "172.17.20.$i:" ;ssh 172.17.20.$i 's
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2505/  
 

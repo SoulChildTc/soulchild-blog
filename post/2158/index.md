@@ -1,4 +1,4 @@
-# traefik-概念简介(一)
+# Traefik-概念简介(一)
 
 <!--more-->
 
@@ -167,6 +167,6 @@ entryPoints:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2158/  
 

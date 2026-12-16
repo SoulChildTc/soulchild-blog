@@ -1,4 +1,4 @@
-# js-获取操作元素
+# Js-获取操作元素
 
 <!--more-->
 1.获取元素
@@ -56,6 +56,6 @@ tags[0].style.color = "skyblue"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2001/  
 

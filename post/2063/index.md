@@ -1,4 +1,4 @@
-# python3环境安装
+# Python3环境安装
 
 <!--more-->
 ```bash
@@ -20,6 +20,6 @@ make install
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2063/  
 

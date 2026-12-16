@@ -1,4 +1,4 @@
-# k8s 对pod抓包
+# K8s 对pod抓包
 
 <!--more-->
 1.查找pod所属的node节点和容器ID
@@ -34,6 +34,6 @@ tcpdump -i vetha6b03cb1 port 80 -nn
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2556/  
 

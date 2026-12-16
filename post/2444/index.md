@@ -1,4 +1,4 @@
-# eureka-server集群部署
+# Eureka-Server集群部署
 
 <!--more-->
 ### 机器分配
@@ -188,6 +188,6 @@ java -Dspring.profiles.active=eureka3 -jar target/eureka-server-0.0.1-SNAPSHOT.j
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2444/  
 

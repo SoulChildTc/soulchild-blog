@@ -1,4 +1,4 @@
-# centos7编译安装5.12.3内核
+# Centos7编译安装5.12.3内核
 
 <!--more-->
 ### 1.下载内核
@@ -71,6 +71,6 @@ reboot
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2385/  
 

@@ -1,4 +1,4 @@
-# docker的四种网络类型
+# Docker的四种网络类型
 
 <!--more-->
 None：不使用网络。使用方式：--network=none
@@ -12,6 +12,6 @@ Bridge：桥接docker0网卡。--network=bridge
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/663/  
 

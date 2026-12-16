@@ -1,4 +1,4 @@
-# blackbox_exporter部署
+# Blackbox_exporter部署
 
 <!--more-->
 #### 1.下载安装
@@ -155,6 +155,6 @@ blackbox.json配置
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1942/  
 

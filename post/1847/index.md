@@ -1,4 +1,4 @@
-# redis哨兵模式配置
+# Redis哨兵模式配置
 
 <!--more-->
 Redis 的 Sentinel 系统用于管理多个 Redis 服务器（instance）， 该系统执行以下三个任务：
@@ -97,6 +97,6 @@ master0:name=mymaster,status=ok,address=10.0.0.31:6380,slaves=3,sentinels=4
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1847/  
 

@@ -1,4 +1,4 @@
-# zabbix添加自定义监控项
+# Zabbix添加自定义监控项
 
 <!--more-->
 两种方式都可以实现
@@ -74,6 +74,6 @@ zabbix_get -s 172.16.1.7 -k sda_tps
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/412/  
 

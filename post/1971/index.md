@@ -1,4 +1,4 @@
-# prometheus-配置文件-rules(三)
+# Prometheus-配置文件-Rules(三)
 
 <!--more-->
 Prometheus支持两种可以配置的规则，记录规则和告警规则,然后定期评估.要创建规则需要通过加载文件的方式,通过glogbal中`rule_files`字段来配置。
@@ -88,6 +88,6 @@ groups:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1971/  
 

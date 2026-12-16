@@ -1,4 +1,4 @@
-# flannel完全卸载
+# Flannel完全卸载
 
 <!--more-->
 1.删除flannel
@@ -40,6 +40,6 @@ systemctl restart kubelet
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2525/  
 

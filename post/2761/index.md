@@ -1,4 +1,4 @@
-# redis-cluster部署
+# Redis-Cluster部署
 
 <!--more-->
 ### 1.安装redis
@@ -147,6 +147,6 @@ cluster info
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2761/  
 

@@ -1,4 +1,4 @@
-# systemd-日志管理
+# Systemd-日志管理
 
 <!--more-->
 原文连接：http://www.ruanyifeng.com/blog/2016/03/systemd-tutorial-commands.html
@@ -91,6 +91,6 @@ $ sudo journalctl --vacuum-time=1years
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1922/  
 

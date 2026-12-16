@@ -1,4 +1,4 @@
-# nginx的rewrite中break和last区别
+# Nginx的rewrite中break和last区别
 
 <!--more-->
 配置文件，没有echo模块的话可以改成return测试。
@@ -46,6 +46,6 @@ break：修改uri后，在当前字段继续向下执行，但不会匹配其他
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/845/  
 

@@ -1,4 +1,4 @@
-# dns服务bind配置
+# Dns服务bind配置
 
 <!--more-->
 1./etc/named.conf
@@ -90,6 +90,6 @@ $TTL 1D
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2317/  
 

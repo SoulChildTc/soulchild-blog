@@ -9,6 +9,6 @@ var xhr = new XMLHttpRequest();xhr.open('GET', 'https://soulchild.cn');xhr.send(
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2808/  
 

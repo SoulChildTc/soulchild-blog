@@ -7,6 +7,6 @@ https://www.redhat.com/sysadmin/mfa-linux
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/700020106/  
 

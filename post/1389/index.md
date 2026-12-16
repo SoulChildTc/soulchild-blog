@@ -1,4 +1,4 @@
-# pip源加速修改
+# Pip源加速修改
 
 <!--more-->
 <pre class="line-numbers" data-line="1" data-start="1"><code class="language-django">vi ~/.pip/pip.conf
@@ -13,6 +13,6 @@ index-url = https://mirrors.aliyun.com/pypi/simple</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1389/  
 

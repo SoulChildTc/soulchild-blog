@@ -1,4 +1,4 @@
-# django-模型关联查询
+# Django-模型关联查询
 
 <!--more-->
 ## 关联查询（一对多）
@@ -98,6 +98,6 @@ HeroInfo模型类有关联属性，就用关联属性hbook查询
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2044/  
 

@@ -64,6 +64,6 @@ openssl x509 -req -in /server/cert/test.com.csr -CA ca.crt -CAkey ca.key -CAcrea
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/859/  
 

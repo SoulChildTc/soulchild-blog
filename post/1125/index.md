@@ -1,4 +1,4 @@
-# mongodb Failed to set up listener: SocketException: Permission denied
+# Mongodb Failed to Set Up Listener: SocketException: Permission Denied
 
 <!--more-->
 tmp目录没有权限导致
@@ -14,6 +14,6 @@ tmp目录没有权限导致
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1125/  
 

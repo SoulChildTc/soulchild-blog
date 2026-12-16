@@ -128,6 +128,6 @@ devbox.json 文件如下, 可以使用 `devbox run test` 和 `devbox run build` 
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/720694636/  
 

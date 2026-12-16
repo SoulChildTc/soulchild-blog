@@ -1,4 +1,4 @@
-# filebeat字段过滤和加工
+# Filebeat字段过滤和加工
 
 <!--more-->
 查看过滤之前的字段：
@@ -24,6 +24,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1686/  
 

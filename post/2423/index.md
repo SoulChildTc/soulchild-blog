@@ -1,4 +1,4 @@
-# elasticsearch7.8.1集群安装并配置TLS+basicauth认证
+# Elasticsearch7.8.1集群安装并配置TLS+basicauth认证
 
 <!--more-->
 ### 1.下载二进制包
@@ -159,6 +159,6 @@ service es start
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2423/  
 

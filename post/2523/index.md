@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-coredns安装(十三)
+# Kubernetes 1.20.7 二进制安装-Coredns安装(十三)
 
 <!--more-->
 ### 一、下载yaml
@@ -244,6 +244,6 @@ wget -O - -o /dev/null my-pod1
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2523/  
 

@@ -1,4 +1,4 @@
-# centos7使用yum安装postgresql9.4
+# Centos7使用yum安装postgresql9.4
 
 <!--more-->
 安装yum源：
@@ -42,6 +42,6 @@ systemctl restart postgresql-9.4.service
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1149/  
 

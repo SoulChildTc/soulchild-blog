@@ -1,4 +1,4 @@
-# java构造方法
+# Java构造方法
 
 <!--more-->
 1. 方法名和类名一致
@@ -33,6 +33,6 @@ public class StrucTure {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2753/  
 

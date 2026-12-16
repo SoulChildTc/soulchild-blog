@@ -1,4 +1,4 @@
-# centos7-nginx1.14.2编译安装
+# Centos7-Nginx1.14.2编译安装
 
 <!--more-->
 ## 下载地址：http://nginx.org/download/nginx-1.14.2.tar.gz
@@ -89,6 +89,6 @@ vim /etc/logrotate.d/nginx
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/210/  
 

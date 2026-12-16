@@ -1,4 +1,4 @@
-# python-装饰器
+# Python-装饰器
 
 <!--more-->
 ## 装饰器原则：
@@ -113,6 +113,6 @@ print(web('哒哒哒哒哒哒'))  # inner('哒哒哒哒哒哒'),inner的父级�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1320/  
 

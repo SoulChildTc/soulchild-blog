@@ -1,4 +1,4 @@
-# mysql 不同类型的大小限制
+# Mysql 不同类型的大小限制
 
 <!--more-->
 
@@ -72,6 +72,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2789/  
 

@@ -1,4 +1,4 @@
-# k8s增加node节点
+# K8s增加node节点
 
 <!--more-->
 1.生成token
@@ -22,6 +22,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1503/  
 

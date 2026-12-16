@@ -1,4 +1,4 @@
-# redis中info参数含义
+# Redis中info参数含义
 
 <!--more-->
 <span style="font-family: 'andale mono', monospace;">进入redis后输入info</span>
@@ -73,6 +73,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1481/  
 

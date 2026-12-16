@@ -1,4 +1,4 @@
-# js 判断是否内网IP
+# Js 判断是否内网IP
 
 <!--more-->
 ```bash
@@ -22,6 +22,6 @@ function IsLAN(ip: string) {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2738/  
 

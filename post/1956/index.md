@@ -1,4 +1,4 @@
-# python-字符串格式化
+# Python-字符串格式化
 
 <!--more-->
 ## 方式一： %格式化
@@ -136,6 +136,6 @@ child
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1956/  
 

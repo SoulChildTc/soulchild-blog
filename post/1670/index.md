@@ -1,4 +1,4 @@
-# kafka2.0.1集群部署
+# Kafka2.0.1集群部署
 
 <!--more-->
 1.下载安装：
@@ -80,6 +80,6 @@ offsets.topic.replication.factor=3</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1670/  
 

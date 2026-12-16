@@ -1,4 +1,4 @@
-# network-manager与interfaces为什么会冲突
+# Network-Manager与interfaces为什么会冲突
 
 <!--more-->
 网络配置的两种方式
@@ -8,6 +8,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1931/  
 

@@ -1,4 +1,4 @@
-# nginx实现负载均衡
+# Nginx实现负载均衡
 
 <!--more-->
 <span style="color: #e53333;"><strong><span style="color: #e53333;">web02配置（我的测试环境web01和web03也是一样的配置）</span></strong></span>
@@ -96,6 +96,6 @@ ip_hash：同一个用户访问，分配到同一台服务器，可以解决sess
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/245/  
 

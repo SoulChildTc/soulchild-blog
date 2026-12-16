@@ -1,4 +1,4 @@
-# iptables命令介绍(二)
+# Iptables命令介绍(二)
 
 <!--more-->
 iptables man手册: https://linux.die.net/man/8/iptables
@@ -142,6 +142,6 @@ iptables -A OUTPUT -p icmp --icmp-type 8 -j ACCEPT
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2328/  
 

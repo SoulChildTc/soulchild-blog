@@ -1,4 +1,4 @@
-# 解决argocd ingress资源状态一直Progressing
+# 解决argocd Ingress资源状态一直Progressing
 
 <!--more-->
 参考: https://argoproj.github.io/argo-cd/operator-manual/health/#custom-health-checks
@@ -23,6 +23,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2687/  
 

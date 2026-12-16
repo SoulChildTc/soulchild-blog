@@ -188,6 +188,6 @@ docker compose up -d
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/docker-compose%E9%83%A8%E7%BD%B2es7.10%E9%9B%86%E7%BE%A4/  
 

@@ -1,4 +1,4 @@
-# redis_exporter部署配置多实例
+# Redis_exporter部署配置多实例
 
 <!--more-->
 #### 1.下载源码：
@@ -75,6 +75,6 @@ systemctl enable mysqld_exporter
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1943/  
 

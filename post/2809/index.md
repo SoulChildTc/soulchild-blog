@@ -1,4 +1,4 @@
-# maven编译设置jar包的名称
+# Maven编译设置jar包的名称
 
 <!--more-->
 和<dependencies>是同级的,这样设置的好处就是在构建容器镜像的时候，所有项目可以统一使用一样的名称。
@@ -30,6 +30,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2809/  
 

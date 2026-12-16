@@ -1,4 +1,4 @@
-# mysql主主复制+keepalived部署
+# Mysql主主复制+keepalived部署
 
 <!--more-->
 环境：
@@ -276,6 +276,6 @@ mysql -ublog -p -h 10.0.0.39
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1264/  
 

@@ -1,4 +1,4 @@
-# nginx中if指令的使用
+# Nginx中if指令的使用
 
 <!--more-->
 if指令用于判断一个条件，如果条件成立，则后面的大括号内的语句将执行
@@ -42,6 +42,6 @@ if指令用于判断一个条件，如果条件成立，则后面的大括号内
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/837/  
 

@@ -1,4 +1,4 @@
-# Jenkins pipeline基础语法详解
+# Jenkins Pipeline基础语法详解
 
 
 <!--more-->
@@ -841,6 +841,6 @@ node {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/684864836/  
 

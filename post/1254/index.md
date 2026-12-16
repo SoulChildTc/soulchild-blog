@@ -1,4 +1,4 @@
-# keepalived开启非抢占模式
+# Keepalived开启非抢占模式
 
 <!--more-->
 主要有两个改动：
@@ -114,6 +114,6 @@ vrrp_instance nginx {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1254/  
 

@@ -1,4 +1,4 @@
-# 解决docker升级后不兼容问题Error response from daemon: Unknown runtime specified docker-runc
+# 解决docker升级后不兼容问题Error Response From Daemon: Unknown Runtime Specified Docker-Runc
 
 <!--more-->
 解决办法：
@@ -10,6 +10,6 @@ systemctl restart docker
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2795/  
 

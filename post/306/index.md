@@ -1,4 +1,4 @@
-# mysql-添加删除索引
+# Mysql-添加删除索引
 
 <!--more-->
 <span style="color: #ff0000;"><strong>1.</strong><strong>添加</strong><strong>PRIMARY KEY（主键索引）</strong></span>
@@ -81,6 +81,6 @@ mysql&gt;create index ind_name_dept on student(name,dept);
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/306/  
 

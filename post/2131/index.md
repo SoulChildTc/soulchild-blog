@@ -1,4 +1,4 @@
-# vsftpd虚拟用户配置(三)
+# Vsftpd虚拟用户配置(三)
 
 <!--more-->
 ## 一、建立用户数据文件
@@ -155,6 +155,6 @@ local_root=/data/ftp/$USER
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2131/  
 

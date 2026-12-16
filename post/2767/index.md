@@ -1,4 +1,4 @@
-# kafka修改topic中的消息保留时间
+# Kafka修改topic中的消息保留时间
 
 <!--more-->
 ### 方法一
@@ -27,6 +27,6 @@ log.cleanup.policy=delete
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2767/  
 

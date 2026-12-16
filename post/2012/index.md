@@ -1,4 +1,4 @@
-# django-配置mysql
+# Django-配置mysql
 
 <!--more-->
 1.安装pymysql
@@ -31,6 +31,6 @@ install_as_MySQLdb()
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2012/  
 

@@ -1,4 +1,4 @@
-# redis安装和基础调优
+# Redis安装和基础调优
 
 <!--more-->
 最新稳定版下载地址：http://download.redis.io/releases/redis-5.0.5.tar.gz
@@ -149,6 +149,6 @@ WantedBy=multi-user.target
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/976/  
 

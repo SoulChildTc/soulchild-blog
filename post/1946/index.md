@@ -1,4 +1,4 @@
-# ingress-nginx配置basic认证
+# Ingress-Nginx配置basic认证
 
 <!--more-->
 ## 1.创建认证文件(注意文件名必须叫auth)
@@ -37,6 +37,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1946/  
 

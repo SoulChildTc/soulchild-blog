@@ -1,4 +1,4 @@
-# ELK-filebeat配置input(三)  
+# ELK-Filebeat配置input(三)  
 
 <!--more-->
 input即配置从哪里获取日志
@@ -166,6 +166,6 @@ json.ignore_decoding_error: true
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2248/  
 

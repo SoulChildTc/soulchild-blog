@@ -1,4 +1,4 @@
-# harbor2.0.1安装部署
+# Harbor2.0.1安装部署
 
 <!--more-->
 ## 一、下载安装包
@@ -106,6 +106,6 @@ cd harbor/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1874/  
 

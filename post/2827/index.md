@@ -1,4 +1,4 @@
-# shell脚本实现多进程
+# Shell脚本实现多进程
 
 <!--more-->
 ```bash
@@ -41,6 +41,6 @@ start $2
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2827/  
 

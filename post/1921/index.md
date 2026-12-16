@@ -1,4 +1,4 @@
-# systemd管理服务--配置文件的含义
+# Systemd管理服务--配置文件的含义
 
 <!--more-->
 原文链接：http://www.ruanyifeng.com/blog/2016/03/systemd-tutorial-commands.html
@@ -51,6 +51,6 @@ Unit 配置文件的完整字段清单，请参考[官方文档](https://www.fre
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1921/  
 

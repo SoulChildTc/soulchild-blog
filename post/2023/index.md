@@ -1,4 +1,4 @@
-# python-协程
+# Python-协程
 
 <!--more-->
 ## 串行执行程序
@@ -147,6 +147,6 @@ gevent.joinall([g1, g2])
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2023/  
 

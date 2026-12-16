@@ -1,4 +1,4 @@
-# mysql-增删改表的字段
+# Mysql-增删改表的字段
 
 <!--more-->
 <strong><span style="color: #ff0000;">在表中增加字段(在最后添加字段)</span></strong>
@@ -94,6 +94,6 @@ mysql&gt;alter table student change id id int primary key auto_increment;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/343/  
 

@@ -1,4 +1,4 @@
-# django-创建项目
+# Django-创建项目
 
 <!--more-->
 ### 安装django
@@ -53,6 +53,6 @@ STATIC_URL = '/static/'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1444/  
 

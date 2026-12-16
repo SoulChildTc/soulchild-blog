@@ -1,4 +1,4 @@
-# mysql常用统计sql
+# Mysql常用统计sql
 
 <!--more-->
 原创:我的二狗呢 
@@ -63,6 +63,6 @@ LIMIT 10 ;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2847/  
 

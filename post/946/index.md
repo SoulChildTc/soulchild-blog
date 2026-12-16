@@ -1,4 +1,4 @@
-# apache负载均衡开启状态检测页面
+# Apache负载均衡开启状态检测页面
 
 <!--more-->
 在配置文件中添加如下内容：
@@ -16,6 +16,6 @@ vim /usr/local/apache2/conf/extra/site1.conf
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/946/  
 

@@ -1,4 +1,4 @@
-# gitlab备份恢复
+# Gitlab备份恢复
 
 <!--more-->
 <span style="font-size: 12pt;"><strong>备份：</strong></span>
@@ -34,6 +34,6 @@ gitlab-ctl start sidekiq</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/797/  
 

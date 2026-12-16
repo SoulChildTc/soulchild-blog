@@ -1,4 +1,4 @@
-# k8s 使用statefulset部署mysql主从
+# K8s 使用statefulset部署mysql主从
 
 <!--more-->
 ### 前言
@@ -316,6 +316,6 @@ k exec -it mysql-1 -- mysql -e 'use soulchild;select id from my_test;'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2577/  
 

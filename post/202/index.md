@@ -1,4 +1,4 @@
-# sersync实现实时同步备份
+# Sersync实现实时同步备份
 
 <!--more-->
 sersync  github下载地址：https://github.com/wsgzao/sersync/
@@ -175,6 +175,6 @@ parse the command param
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/202/  
 

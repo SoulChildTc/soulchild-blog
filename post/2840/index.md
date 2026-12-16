@@ -1,4 +1,4 @@
-# Apisix lua插件开发流程(docker-compose部署)
+# Apisix Lua插件开发流程(docker-Compose部署)
 
 <!--more-->
 ### 准备
@@ -76,6 +76,6 @@ docker restart docker-apisix_apisix-dashboard_1
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2840/  
 

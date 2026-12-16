@@ -1,4 +1,4 @@
-# tekton学习-PipelineResources对象(一)
+# Tekton学习-PipelineResources对象(一)
 
 <!--more-->
 ## 概述
@@ -65,6 +65,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2628/  
 

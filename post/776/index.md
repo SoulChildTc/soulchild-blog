@@ -1,4 +1,4 @@
-# ansible命令常用参数和Ad-hoc的使用格式
+# Ansible命令常用参数和Ad-Hoc的使用格式
 
 <!--more-->
 <span style="color: #ff0000;"><strong>ansible命令的常用选项：</strong></span>
@@ -44,6 +44,6 @@ ansible 主机或组   -m  模块名  -a   '模块参数'   ansible参�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/776/  
 

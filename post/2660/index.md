@@ -1,4 +1,4 @@
-# Istio使用nginx-controller作为网关
+# Istio使用nginx-Controller作为网关
 
 <!--more-->
 参考链接: https://www.tetrate.io/blog/using-istio-with-other-ingress-proxies/
@@ -81,6 +81,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2660/  
 

@@ -1,4 +1,4 @@
-# Ubuntu报“xxx is not in the sudoers fileThis incident...”错误解决方法
+# Ubuntu报“xxx Is Not in the Sudoers FileThis Incident...”错误解决方法
 
 <!--more-->
 <div align="left"><a href="http://www.linuxidc.com/topicnews.aspx?tid=2" target="_blank" rel="noopener">Ubuntu</a>下普通用户用sudo执行命令时报"xxx is not in the sudoers file.This incident will be reported"错误，解决方法就是在/etc/sudoers文件里给该用户添加权限。如下：</div>
@@ -28,6 +28,6 @@ youuser            ALL=(ALL)                NOPASSWD: ALL
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/138/  
 

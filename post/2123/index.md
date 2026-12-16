@@ -1,4 +1,4 @@
-# python-GIL锁介绍进程线程效率比较
+# Python-GIL锁介绍进程线程效率比较
 
 <!--more-->
 ```
@@ -76,6 +76,6 @@ if __name__ == '__main__':
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2123/  
 

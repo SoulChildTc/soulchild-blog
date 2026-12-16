@@ -1,4 +1,4 @@
-# sed命令的使用
+# Sed命令的使用
 
 <!--more-->
 <h2><span style="font-size: 12pt;"><strong><span style="color: #ff0000;">命令格式：</span></strong></span></h2>
@@ -138,6 +138,6 @@ sed '/root/s/^/#&amp;/' test.conf
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/365/  
 

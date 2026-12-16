@@ -1,4 +1,4 @@
-# js-操作节点
+# Js-操作节点
 
 <!--more-->
 ```html
@@ -88,6 +88,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2007/  
 

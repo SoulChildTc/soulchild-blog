@@ -1,4 +1,4 @@
-# zabbix4.0编译安装
+# Zabbix4.0编译安装
 
 <!--more-->
 下载地址：
@@ -81,6 +81,6 @@ WantedBy=multi-user.target</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1395/  
 

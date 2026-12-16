@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-使用cfssl生成配置证书(三)
+# Kubernetes 1.20.7 二进制安装-使用cfssl生成配置证书(三)
 
 <!--more-->
 ### 一、下载安装cfssl工具
@@ -397,6 +397,6 @@ cfssl gencert -ca /etc/kubernetes/pki/ca/ca.pem -ca-key /etc/kubernetes/pki/ca/c
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2462/  
 

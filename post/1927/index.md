@@ -1,4 +1,4 @@
-# find根据时间属性查找文件
+# Find根据时间属性查找文件
 
 <!--more-->
 -newerXY参数：X和Y均为变量。其中X指find的目标文件属性，Y代表参照属性。
@@ -29,6 +29,6 @@ find ./ -type f -newermt '2020-08-17' ! -newermt '2020-08-21'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1927/  
 

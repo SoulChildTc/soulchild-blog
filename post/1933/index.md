@@ -1,4 +1,4 @@
-# k8s部署prometheus+alertmanager+grafana
+# K8s部署prometheus+alertmanager+grafana
 
 <!--more-->
 ## 一、prometheus
@@ -695,6 +695,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1933/  
 

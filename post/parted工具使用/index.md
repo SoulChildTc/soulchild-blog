@@ -69,6 +69,6 @@ mkfs.xfs /dev/sdb1
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/parted%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8/  
 

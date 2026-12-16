@@ -1,4 +1,4 @@
-# alpine镜像修改时区时间
+# Alpine镜像修改时区时间
 
 <!--more-->
 dockerfile中添加如下内容即可：
@@ -21,6 +21,6 @@ ADD ./target/xxx.jar /
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1118/  
 

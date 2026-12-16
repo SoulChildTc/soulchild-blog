@@ -1,4 +1,4 @@
-# vsftpd本地用户(系统用户)模式(二)
+# Vsftpd本地用户(系统用户)模式(二)
 
 <!--more-->
 ## 本地用户
@@ -65,6 +65,6 @@ userlist_file=/etc/vsftpd.user_list
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2130/  
 

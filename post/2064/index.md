@@ -6,6 +6,6 @@ https://opensupport.alipay.com/support/helpcenter/192/201602471955?ant_source=an
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2064/  
 

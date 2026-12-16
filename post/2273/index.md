@@ -1,4 +1,4 @@
-# k8s使用calico实现不同namespace网络隔离
+# K8s使用calico实现不同namespace网络隔离
 
 <!--more-->
 ### 一、准备环境
@@ -190,6 +190,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2273/  
 

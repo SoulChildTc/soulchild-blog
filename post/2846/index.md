@@ -1,4 +1,4 @@
-# tokudb 表空间回收
+# Tokudb 表空间回收
 
 <!--more-->
 使用这个命令回收表空间，剩余的磁盘空间最好大于等于50%
@@ -12,6 +12,6 @@ select dictionary_name, bt_size_allocated/1024/1024/1024 as '已分配大小(GB)
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2846/  
 

@@ -1,4 +1,4 @@
-# mysqldump备份数据库
+# Mysqldump备份数据库
 
 <!--more-->
 1.参数
@@ -54,6 +54,6 @@ mysqldump -uroot -p123 -A --master-data=2 --single-transaction -R --triggers -E 
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/334/  
 

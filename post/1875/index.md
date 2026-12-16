@@ -1,4 +1,4 @@
-# kubeadm堆叠方案部署k8s高可用集群
+# Kubeadm堆叠方案部署k8s高可用集群
 
 <!--more-->
 1.host解析
@@ -574,6 +574,6 @@ kubeadm join k8s-master:8443 --token 69zo1f.ewu91vkugod22372     --discovery-tok
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1875/  
 

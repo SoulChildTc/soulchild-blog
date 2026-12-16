@@ -213,6 +213,6 @@ kubectl exec -it -n devops-tools jenkins-5498fbb866-twvxq -- cat /var/jenkins_ho
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/k8s%E9%83%A8%E7%BD%B2jenkins/  
 

@@ -1,4 +1,4 @@
-# yum只下载不安装
+# Yum只下载不安装
 
 <!--more-->
 两种方式：
@@ -19,6 +19,6 @@ yumdownloader --destdir=/tmp/jq --resolve jq
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1924/  
 

@@ -1,4 +1,4 @@
-# prometheus-配置文件-global、rule_files、remote_read|write(一)
+# Prometheus-配置文件-Global、rule_files、remote_read|write(一)
 
 <!--more-->
 ## 一、global(全局配置)
@@ -80,6 +80,6 @@ remote_read:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1963/  
 

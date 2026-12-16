@@ -1,4 +1,4 @@
-# iptables状态机制(连接跟踪机制)
+# Iptables状态机制(连接跟踪机制)
 
 <!--more-->
 本文引自: https://www.frozentux.net/iptables-tutorial/cn/iptables-tutorial-cn-1.1.19.html#STATEMACHINE，修改了部分内容，便于自己理解
@@ -60,6 +60,6 @@ INVALID说明数据包不能被识别属于哪个连接或没有任何状态。�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2337/  
 

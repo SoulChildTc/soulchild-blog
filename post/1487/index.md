@@ -39,6 +39,6 @@ GRANT Select ON TABLE my_db.schema2.table2 TO "user1"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1487/  
 

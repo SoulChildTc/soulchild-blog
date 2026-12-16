@@ -1,4 +1,4 @@
-# helm模板开发-流程控制、作用域、循环、变量(三)
+# Helm模板开发-流程控制、作用域、循环、变量(三)
 
 <!--more-->
 # 运算符
@@ -289,6 +289,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1806/  
 

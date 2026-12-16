@@ -1,4 +1,4 @@
-# rabbitmq3.6.5常用配置
+# Rabbitmq3.6.5常用配置
 
 <!--more-->
 本文转自：https://www.cnblogs.com/zhming26/p/6140307.html
@@ -34,6 +34,6 @@ heartbeat     #客户端与服务端心跳间隔，设置为0则关闭心跳，�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1770/  
 

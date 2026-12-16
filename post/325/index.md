@@ -1,4 +1,4 @@
-# mysql-update修改
+# Mysql-Update修改
 
 <!--more-->
 语法：update 表名 set 字段=新值 where 条件;(<span style="background-color: #e53333; color: #000000;">不写条件则更改所有内容，所以条件一定要确认好</span>)
@@ -10,6 +10,6 @@ mysql&gt;update test set name='ritian' where id=3;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/325/  
 

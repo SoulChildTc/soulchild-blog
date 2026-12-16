@@ -1,4 +1,4 @@
-# kibana安装配置
+# Kibana安装配置
 
 <!--more-->
 下载安装：
@@ -23,6 +23,6 @@ kibana.index: ".kibana"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1703/  
 

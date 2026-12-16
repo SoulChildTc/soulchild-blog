@@ -1,4 +1,4 @@
-# Istio virtualservice匹配cookie
+# Istio Virtualservice匹配cookie
 
 <!--more-->
 Istio中的正则(RE2)使用起来不习惯,防止忘记特留此文
@@ -32,6 +32,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2708/  
 

@@ -50,6 +50,6 @@ cpu单位m的含义：该容器启动时请求100/2000的核心（5％）并且�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1591/  
 

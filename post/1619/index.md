@@ -1,4 +1,4 @@
-# groovy常用方法
+# Groovy常用方法
 
 <!--more-->
 <h3>字符串：</h3>
@@ -65,6 +65,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1619/  
 

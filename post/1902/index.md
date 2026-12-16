@@ -1,4 +1,4 @@
-# logrotate日志切割归档
+# Logrotate日志切割归档
 
 <!--more-->
 ## 命令
@@ -132,6 +132,6 @@ maxsize   5M
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1902/  
 

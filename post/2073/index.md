@@ -1,4 +1,4 @@
-# alertmanager配置文件详解(四)
+# Alertmanager配置文件详解(四)
 
 <!--more-->
 ## 1.配置文件
@@ -146,6 +146,6 @@ receivers:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2073/  
 

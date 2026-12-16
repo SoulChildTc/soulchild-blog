@@ -1,4 +1,4 @@
-# kubeadm部署kubernetes 1.14单主集群
+# Kubeadm部署kubernetes 1.14单主集群
 
 <!--more-->
 本文参考：https://www.kubernetes.org.cn/5462.html
@@ -227,6 +227,6 @@ kubectl describe secrets -n kube-system `kubectl get secret -n kube-system | awk
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1100/  
 

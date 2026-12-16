@@ -1,4 +1,4 @@
-# k8s使用metrics-server实现hpa弹性伸缩
+# K8s使用metrics-Server实现hpa弹性伸缩
 
 <!--more-->
 集群版本：
@@ -107,6 +107,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1567/  
 

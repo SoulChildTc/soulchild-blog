@@ -83,6 +83,6 @@ drwxr-xr-x 3 root root 4096 Oct 5 12:09 ROOT #→默认网站根目录</code></p
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/470/  
 

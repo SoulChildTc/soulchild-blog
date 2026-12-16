@@ -1,4 +1,4 @@
-# nginx优化
+# Nginx优化
 
 <!--more-->
 参考：https://www.cnblogs.com/cheyunhua/p/10670070.html
@@ -116,6 +116,6 @@ tcp_nopush on：必须在sendfile开启模式才有效，防止网路阻塞，�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/816/  
 

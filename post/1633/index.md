@@ -1,4 +1,4 @@
-# jenkins集成github登陆
+# Jenkins集成github登陆
 
 <!--more-->
 1.安装插件
@@ -54,6 +54,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1633/  
 

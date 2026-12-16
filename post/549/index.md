@@ -1,4 +1,4 @@
-# centos7开启console控制台登录
+# Centos7开启console控制台登录
 
 <!--more-->
 修改内核参数
@@ -14,6 +14,6 @@ reboot
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/549/  
 

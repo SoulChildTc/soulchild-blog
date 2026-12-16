@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-初始化环境(二)
+# Kubernetes 1.20.7 二进制安装-初始化环境(二)
 
 <!--more-->
 ## 所有节点执行
@@ -137,6 +137,6 @@ for i in `awk '/172/{print $1}' /etc/hosts | uniq`;do ssh-copy-id -i ~/.ssh/id_r
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2457/  
 

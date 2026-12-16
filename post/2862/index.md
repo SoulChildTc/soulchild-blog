@@ -1,4 +1,4 @@
-# datax抽数
+# Datax抽数
 
 <!--more-->
 datax是插件机制的,一般插件支持读写，比如mysql，某些插件支持只写比如es的。
@@ -73,6 +73,6 @@ python ./bin/datax.py conf/xxx.json
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2862/  
 

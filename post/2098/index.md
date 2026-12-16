@@ -1,4 +1,4 @@
-# find -mtime的含义
+# Find -Mtime的含义
 
 <!--more-->
 find -mtime +N/-N/N
@@ -19,6 +19,6 @@ find -mtime +N/-N/N
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2098/  
 

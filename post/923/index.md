@@ -1,4 +1,4 @@
-# centos7下访问不到tmp目录下文件的问题
+# Centos7下访问不到tmp目录下文件的问题
 
 <!--more-->
 <div></div>
@@ -37,6 +37,6 @@ WantedBy=multi-user.target</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/923/  
 

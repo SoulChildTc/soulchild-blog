@@ -1,4 +1,4 @@
-# helm模板开发-命名模板(四)
+# Helm模板开发-命名模板(四)
 
 <!--more-->
 命名模板时要记住的重要细节：**模板名称是全局的**。如果您声明两个具有相同名称的模板，则以最后加载的那个为准。由于子chart中的模板是与顶级模板一起编译的，因此应谨慎使用图表特定名称来命名模板。
@@ -305,6 +305,6 @@ nindent和indent的区别：nindent会在缩进前多出一个换行符
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1828/  
 

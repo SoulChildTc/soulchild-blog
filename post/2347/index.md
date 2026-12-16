@@ -1,4 +1,4 @@
-# iptables-模块&amp;规则记录
+# Iptables-模块&amp;规则记录
 
 <!--more-->
 ### recent模块
@@ -113,6 +113,6 @@ iptables -A INPUT -p tcp --dport 22 -m state --state ESTABLISHED -j ACCEPT
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2347/  
 

@@ -1,4 +1,4 @@
-# zabbix之使用grafana展示图形
+# Zabbix之使用grafana展示图形
 
 <!--more-->
 <h3><span style="font-size: 12pt;"><strong><span style="color: #ff0000;">下载安装：</span></strong></span></h3>
@@ -67,6 +67,6 @@ https://www.cnblogs.com/kevingrace/p/7108060.html
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/442/  
 

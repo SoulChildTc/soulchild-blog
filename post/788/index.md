@@ -1,4 +1,4 @@
-# ansible之setup模块常用的信息
+# Ansible之setup模块常用的信息
 
 <!--more-->
 文章转自：https://blog.51cto.com/liuzhengwei521/1962350
@@ -54,6 +54,6 @@ ansible_python_version：显示python版本
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/788/  
 

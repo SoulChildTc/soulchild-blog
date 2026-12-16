@@ -1,4 +1,4 @@
-# nginx-proxy_redirect
+# Nginx-Proxy_redirect
 
 <!--more-->
 当nginx代理的后端服务器有301、302重定向时,我们可以通过proxy_redirect来重写Location请求头。
@@ -75,6 +75,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2066/  
 

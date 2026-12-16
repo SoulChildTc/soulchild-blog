@@ -1,4 +1,4 @@
-# zookeeper-3.4.14集群部署配置
+# Zookeeper-3.4.14集群部署配置
 
 <!--more-->
 下载地址：
@@ -52,6 +52,6 @@ echo 1 &gt; /data/zookeeper/myid</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1663/  
 

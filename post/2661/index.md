@@ -1,4 +1,4 @@
-# k8s强制删除namespace
+# K8s强制删除namespace
 
 <!--more-->
 ```yaml
@@ -10,6 +10,6 @@ kubectl get namespace ${ns} -o json | jq '.spec.finalizers=[]' | kubectl replace
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2661/  
 

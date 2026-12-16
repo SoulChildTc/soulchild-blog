@@ -1,4 +1,4 @@
-# tesseract识别简单数字图片
+# Tesseract识别简单数字图片
 
 <!--more-->
 ```yaml
@@ -47,6 +47,6 @@ os.remove("resources/hotline.png")
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2644/  
 

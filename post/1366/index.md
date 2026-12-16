@@ -1,4 +1,4 @@
-# k8s调度node失败
+# K8s调度node失败
 
 <!--more-->
 <pre class="line-numbers"><code class="language-bash">journalctl -u kubelet.service -f
@@ -18,6 +18,6 @@ https://my.oschina.net/xiaominmin/blog/1944054?spm=a2c4e.10696291.0.0.6fa919a4mL
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1366/  
 

@@ -1,4 +1,4 @@
-# vmware esxi密码破解重置
+# Vmware Esxi密码破解重置
 
 <!--more-->
 1.用centos6光盘启动，进入救援(恢复)模式。
@@ -44,6 +44,6 @@ cp state.tgz /mnt/test
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2213/  
 

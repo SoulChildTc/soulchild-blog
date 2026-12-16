@@ -1,4 +1,4 @@
-# argocd安装及入门使用
+# Argocd安装及入门使用
 
 <!--more-->
 ## 一、安装
@@ -154,6 +154,6 @@ argocd proj deny-namespace-resource <PROJECT> <GROUP> <KIND>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2682/  
 

@@ -1,4 +1,4 @@
-# groovy函数使用
+# Groovy函数使用
 
 <!--more-->
 定义一个函数：
@@ -17,6 +17,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1625/  
 

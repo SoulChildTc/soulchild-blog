@@ -1,4 +1,4 @@
-# cmdline-jmxclient获取jvm的Mbean线程信息
+# Cmdline-Jmxclient获取jvm的Mbean线程信息
 
 <!--more-->
 工具下载：http://crawler.archive.org/cmdline-jmxclient/cmdline-jmxclient-0.10.3.jar
@@ -19,6 +19,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2151/  
 

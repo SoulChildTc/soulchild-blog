@@ -1,4 +1,4 @@
-# nginx虚拟机主机配置
+# Nginx虚拟机主机配置
 
 <!--more-->
 <pre class="pure-highlightjs"><code class="nginx">server {
@@ -26,6 +26,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/807/  
 

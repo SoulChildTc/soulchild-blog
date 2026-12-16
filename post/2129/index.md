@@ -1,4 +1,4 @@
-# vsftpd安装和匿名模式(一)
+# Vsftpd安装和匿名模式(一)
 
 <!--more-->
 ## 一、安装启动
@@ -51,6 +51,6 @@ anon_root=/var/ftp/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2129/  
 

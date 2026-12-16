@@ -1,4 +1,4 @@
-# mysql忘记root密码解决方法
+# Mysql忘记root密码解决方法
 
 <!--more-->
 跳过mysql的TCP/IP连接方式和验证模块
@@ -35,6 +35,6 @@ mysqld_safe --defaults-file=/etc/my.cnf --skip-grant-tables --skip-networking  
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/283/  
 

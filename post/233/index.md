@@ -1,4 +1,4 @@
-# ssh批量分发公钥简易脚本
+# Ssh批量分发公钥简易脚本
 
 <!--more-->
 #非交互生成密钥对,生成前确认.ssh目录下没有同名文件，否则会提示是否覆盖
@@ -64,6 +64,6 @@ nfs01
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/233/  
 

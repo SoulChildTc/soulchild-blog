@@ -1,4 +1,4 @@
-# mongodb常用命令
+# Mongodb常用命令
 
 <!--more-->
 创建超级管理员
@@ -66,6 +66,6 @@ db.serverStatus().connections
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1292/  
 

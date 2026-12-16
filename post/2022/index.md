@@ -1,4 +1,4 @@
-# django-静态文件配置
+# Django-静态文件配置
 
 <!--more-->
 settings.py配置三个部分
@@ -31,6 +31,6 @@ STATICFILES_DIRS = [
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2022/  
 

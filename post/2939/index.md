@@ -1,4 +1,4 @@
-# go实现切片的冒泡排序
+# Go实现切片的冒泡排序
 
 <!--more-->
 ```bash
@@ -55,6 +55,6 @@ func swap(s []int, i, j int) {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2939/  
 

@@ -1,4 +1,4 @@
-# prometheus-指标类型
+# Prometheus-指标类型
 
 <!--more-->
 本文内容来自图书prometheus监控实战
@@ -35,6 +35,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1958/  
 

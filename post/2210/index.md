@@ -1,4 +1,4 @@
-# debian-libreoffice镜像
+# Debian-Libreoffice镜像
 
 <!--more-->
 ```bash
@@ -26,6 +26,6 @@ deb http://mirrors.163.com/debian-security buster/updates main contrib non-free
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2210/  
 

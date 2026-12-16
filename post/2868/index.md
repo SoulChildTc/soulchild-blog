@@ -1,4 +1,4 @@
-# nginx-ingress丢失header问题
+# Nginx-Ingress丢失header问题
 
 <!--more-->
 最近从其他地方迁移过来一个没人维护的服务,容器化后跑在k8s上, 都配置完后发现无法正常访问,看日志说没获取到token,心想可能是nginx代理这块丢失了header信息。
@@ -56,6 +56,6 @@ enable-underscores-in-headers: enabled
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2868/  
 

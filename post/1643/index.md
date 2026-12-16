@@ -1,4 +1,4 @@
-# Shell中判断语句if中-z至-d的意思
+# Shell中判断语句if中-Z至-D的意思
 
 <!--more-->
 [ -a FILE ] 如果 FILE 存在则为真。
@@ -62,6 +62,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1643/  
 

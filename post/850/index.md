@@ -1,4 +1,4 @@
-# nginx负载均衡的五种算法
+# Nginx负载均衡的五种算法
 
 <!--more-->
 参考：https://blog.csdn.net/chenyulancn/article/details/70800991
@@ -74,6 +74,6 @@ ip_hash：同一个用户访问，分配到同一台服务器，可以解决sess
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/850/  
 

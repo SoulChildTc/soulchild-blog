@@ -1,4 +1,4 @@
-# zabbix监控HP DL360 Gen10服务器,告警System status is in critical state
+# Zabbix监控HP DL360 Gen10服务器,告警System Status Is in Critical State
 
 <!--more-->
 zabbix状态：
@@ -15,6 +15,6 @@ zabbix状态：
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2233/  
 

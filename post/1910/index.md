@@ -1,4 +1,4 @@
-# hostNetwork方式部署traefik2.2
+# HostNetwork方式部署traefik2.2
 
 <!--more-->
 方式1:helm安装
@@ -68,6 +68,6 @@ http://traefik.my.com:9000/dashboard/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1910/  
 

@@ -1,4 +1,4 @@
-# golang命名规范
+# Golang命名规范
 
 <!--more-->
 ### 包名称
@@ -58,6 +58,6 @@ func TestImplicit(t *testing.T)  {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2797/  
 

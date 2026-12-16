@@ -1,4 +1,4 @@
-# mysql-select查询(1)
+# Mysql-Select查询(1)
 
 <!--more-->
 <h2><span style="font-size: 12pt;"><strong><span style="color: #ff0000;">简单查询</span></strong></span></h2>
@@ -43,6 +43,6 @@ mysql&gt; select id,name from test order by id desc;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/319/  
 

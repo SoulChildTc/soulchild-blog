@@ -1,4 +1,4 @@
-# zabbix传参形式的自定义监控项
+# Zabbix传参形式的自定义监控项
 
 <!--more-->
 ### agent端配置
@@ -46,6 +46,6 @@ tps[sda]
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/418/  
 

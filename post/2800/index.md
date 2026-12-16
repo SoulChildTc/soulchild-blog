@@ -1,4 +1,4 @@
-# mailx命令行发送邮件
+# Mailx命令行发送邮件
 
 <!--more-->
 ```bash
@@ -14,6 +14,6 @@ echo "邮件内容" | mailx -s "邮件标题" xxx@qq.com
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2800/  
 

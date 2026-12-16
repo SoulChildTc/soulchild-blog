@@ -1,4 +1,4 @@
-# mysql-insert插入
+# Mysql-Insert插入
 
 <!--more-->
 <strong>基础创建语句</strong>
@@ -61,6 +61,6 @@ mysql&gt; insert into test values(1,'soulchild'),(2,'xiaoming'),(3,'xiaobai'),(4
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/310/  
 

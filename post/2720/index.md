@@ -1,4 +1,4 @@
-# tekton-trigger
+# Tekton-Trigger
 
 <!--more-->
 见图
@@ -7,6 +7,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2720/  
 

@@ -36,6 +36,6 @@ docker run \
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/%E5%BF%AB%E9%80%9F%E9%83%A8%E7%BD%B2openldap%E6%B5%8B%E8%AF%95/  
 

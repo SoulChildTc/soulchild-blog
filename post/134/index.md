@@ -1,4 +1,4 @@
-# linux系统使用密钥验证远程登录
+# Linux系统使用密钥验证远程登录
 
 <!--more-->
 1.按照以下提示输入即可
@@ -29,6 +29,6 @@ id_rsa id_rsa.pub
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/134/  
 

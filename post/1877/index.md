@@ -1,4 +1,4 @@
-# hadoop3.2.1集群部署
+# Hadoop3.2.1集群部署
 
 <!--more-->
 HDFS的守护进程分别是NameNode, SecondaryNameNode,DataNode.
@@ -188,6 +188,6 @@ http://hadoop-01:8088/cluster/nodes
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1877/  
 

@@ -1,4 +1,4 @@
-# helm2安装使用
+# Helm2安装使用
 
 <!--more-->
 ## 安装
@@ -81,6 +81,6 @@ helm inspect aliyun/mariadb
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1801/  
 

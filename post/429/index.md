@@ -1,4 +1,4 @@
-# zabbix触发器和依赖关系简单说明
+# Zabbix触发器和依赖关系简单说明
 
 <!--more-->
 <h3><span style="font-size: 12pt;"><strong><span style="color: #ff0000;">用户登录数量举例：</span></strong></span></h3>
@@ -30,6 +30,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/429/  
 

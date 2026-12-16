@@ -1,4 +1,4 @@
-# rabbitmq常用命令行(一)-plugins
+# Rabbitmq常用命令行(一)-Plugins
 
 <!--more-->
 ## 服务启用管理
@@ -51,6 +51,6 @@ rabbitmq-plugins set rabbitmq_management
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1772/  
 

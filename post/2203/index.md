@@ -1,4 +1,4 @@
-# iptables共享网络
+# Iptables共享网络
 
 <!--more-->
 主机1:
@@ -29,6 +29,6 @@ route add default gw 172.16.0.1
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2203/  
 

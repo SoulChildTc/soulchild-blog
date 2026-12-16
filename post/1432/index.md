@@ -1,4 +1,4 @@
-# pgsql创建库、用户、授权
+# Pgsql创建库、用户、授权
 
 <!--more-->
 <pre class="line-numbers" data-line="1" data-start="1"><code class="language-bash">
@@ -14,6 +14,6 @@ GRANT ALL PRIVILEGES ON DATABASE database_nname TO user_name;</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1432/  
 

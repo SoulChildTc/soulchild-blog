@@ -1,4 +1,4 @@
-# ansible2.7.5编写简单剧本playbook
+# Ansible2.7.5编写简单剧本playbook
 
 <!--more-->
 ## playbook配置项说明:
@@ -139,6 +139,6 @@ ansilbe  ip -m setup
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/256/  
 

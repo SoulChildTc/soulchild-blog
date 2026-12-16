@@ -1,4 +1,4 @@
-# pg_xlog过大清理
+# Pg_xlog过大清理
 
 <!--more-->
 ### 介绍
@@ -33,6 +33,6 @@ pg_archivecleanup /data/postgresql/pg_xlog/ 0000000500001C8100000069
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2802/  
 

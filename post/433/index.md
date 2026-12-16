@@ -1,4 +1,4 @@
-# zabbix内置邮件报警
+# Zabbix内置邮件报警
 
 <!--more-->
 <h3><strong>Web配置：</strong></h3>
@@ -29,6 +29,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/433/  
 

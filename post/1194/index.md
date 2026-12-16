@@ -1,4 +1,4 @@
-# nginx配置pathinfo，解决thinkphp404问题
+# Nginx配置pathinfo，解决thinkphp404问题
 
 <!--more-->
 参考地址：https://www.cnblogs.com/hfdp/p/5867844.html
@@ -34,6 +34,6 @@ SCRIPT_NAME /index.php
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1194/  
 

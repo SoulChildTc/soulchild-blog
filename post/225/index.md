@@ -1,4 +1,4 @@
-# centos6.5安装cacti0.8.8h
+# Centos6.5安装cacti0.8.8h
 
 <!--more-->
 ##cacti0.8.8h安装笔记
@@ -115,6 +115,6 @@ Console -&gt; Utilities 点击Rebuild Poller Cache，重建缓存
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/225/  
 

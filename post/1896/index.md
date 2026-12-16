@@ -79,6 +79,6 @@ xfs_growfs /dev/data/datalv
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1896/  
 

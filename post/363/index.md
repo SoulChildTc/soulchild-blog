@@ -1,4 +1,4 @@
-# shell中sh、source、. 、.杠、执行脚本的区别
+# Shell中sh、source、. 、.杠、执行脚本的区别
 
 <!--more-->
 1.sh
@@ -16,6 +16,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/363/  
 

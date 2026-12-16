@@ -1,4 +1,4 @@
-# gitlab安装和汉化的两种方式
+# Gitlab安装和汉化的两种方式
 
 <!--more-->
 <span style="font-size: 14pt; color: #ff0000;"><strong>一、安装gitlab</strong></span>
@@ -93,6 +93,6 @@ gitlab-ctl restart</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/729/  
 

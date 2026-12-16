@@ -1,4 +1,4 @@
-# filebeat6.8.9安装并配置输出日志到kafka
+# Filebeat6.8.9安装并配置输出日志到kafka
 
 <!--more-->
 1.安装部署：
@@ -71,6 +71,6 @@ nohup ./filebeat -e -c filebeat.yml &amp;</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1679/  
 

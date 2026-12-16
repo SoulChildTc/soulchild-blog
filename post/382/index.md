@@ -1,4 +1,4 @@
-# zabbix监控之利用percona-zabbix监控mysql数据库
+# Zabbix监控之利用percona-Zabbix监控mysql数据库
 
 <!--more-->
 percona-zabbix插件下载地址：https://www.percona.com/downloads/
@@ -85,6 +85,6 @@ RES=`HOME=~zabbix mysql -uroot -pxxx -e 'SHOW SLAVE STATUS\G'...................
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/382/  
 

@@ -1,4 +1,4 @@
-# Istio 配置istio-ingressgateway 单向TLS
+# Istio 配置istio-Ingressgateway 单向TLS
 
 <!--more-->
 ### 一、 部署正常服务
@@ -170,6 +170,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2709/  
 

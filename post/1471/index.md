@@ -1,4 +1,4 @@
-# django中使用redis存储session
+# Django中使用redis存储session
 
 <!--more-->
 1.安装django-redis-sessions模块
@@ -55,6 +55,6 @@ python manage.py runserver
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1471/  
 

@@ -1,4 +1,4 @@
-# python常用模块
+# Python常用模块
 
 <!--more-->
 OS模块
@@ -36,6 +36,6 @@ os.path.getsize(path) 返回path的大小</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1414/  
 

@@ -1,4 +1,4 @@
-# postgres_exporter部署
+# Postgres_exporter部署
 
 <!--more-->
 ####  1.下载安装：
@@ -116,6 +116,6 @@ systemctl enable mysqld_exporter
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1940/  
 

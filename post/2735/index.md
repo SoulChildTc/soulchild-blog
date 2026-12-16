@@ -1,4 +1,4 @@
-# elasticsearch核心概念
+# Elasticsearch核心概念
 
 <!--more-->
 ### 一、NRT(近实时)
@@ -95,6 +95,6 @@ Replica Shard也可以提供查询的能力，所以在执行多个检索操作�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2735/  
 

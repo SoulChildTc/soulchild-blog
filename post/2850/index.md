@@ -1,4 +1,4 @@
-# nvidia_gpu_exporter部署
+# Nvidia_gpu_exporter部署
 
 <!--more-->
 项目: https://github.com/utkuozdemir/nvidia_gpu_exporter
@@ -2095,6 +2095,6 @@ grafana相对于原作的增加了Instance维度
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2850/  
 

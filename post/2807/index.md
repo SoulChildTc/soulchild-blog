@@ -1,4 +1,4 @@
-# k8s kubectl 自定义输出template
+# K8s Kubectl 自定义输出template
 
 <!--more-->
 备忘
@@ -14,6 +14,6 @@ k get ingress -A -o template --template='{{range .items}}{{.metadata.name}}--cla
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2807/  
 

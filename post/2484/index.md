@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-controller-manager(七)
+# Kubernetes 1.20.7 二进制安装-Controller-Manager(七)
 
 <!--more-->
 ### 一、安装controller-manager
@@ -177,6 +177,6 @@ kube-controller-manager   master02_d6925209-5d63-4840-bc1c-9f16f4d8547b   14h
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2484/  
 

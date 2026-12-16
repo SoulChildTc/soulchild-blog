@@ -29,6 +29,6 @@ https://www.ruanyifeng.com/blog/2007/10/ascii_unicode_and_utf-8.html
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2934/  
 

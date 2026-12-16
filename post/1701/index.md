@@ -1,4 +1,4 @@
-# filebeat+kafka+logstash收集日志到es使用kibana展示
+# Filebeat+kafka+logstash收集日志到es使用kibana展示
 
 <!--more-->
 实现逻辑
@@ -75,6 +75,6 @@ output {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1701/  
 

@@ -1,4 +1,4 @@
-# kafka操作删除消费者组
+# Kafka操作删除消费者组
 
 <!--more-->
 列出消费者组
@@ -20,6 +20,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2772/  
 

@@ -1,4 +1,4 @@
-# zabbix通过自动注册创建主机
+# Zabbix通过自动注册创建主机
 
 <!--more-->
 安装zabbix-agent
@@ -53,6 +53,6 @@ systemctl restart zabbix-agent
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1408/  
 

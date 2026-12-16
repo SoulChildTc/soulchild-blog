@@ -1,4 +1,4 @@
-# alertmanager-webhook发送告警&amp;恢复信息的请求体
+# Alertmanager-Webhook发送告警&amp;恢复信息的请求体
 
 <!--more-->
 ### 告警
@@ -194,6 +194,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2169/  
 

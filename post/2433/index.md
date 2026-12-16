@@ -1,4 +1,4 @@
-# nacos 2.0.1集群部署
+# Nacos 2.0.1集群部署
 
 <!--more-->
 ### 1.部署架构
@@ -124,6 +124,6 @@ curl -s -X GET 'http://my.nacos.cn/nacos/v1/ns/operator/servers' | jq .servers
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2433/  
 

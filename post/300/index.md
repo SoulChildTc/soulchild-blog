@@ -1,4 +1,4 @@
-# mysql基础sql语句(1)
+# Mysql基础sql语句(1)
 
 <!--more-->
 <span style="text-indent: 24px; white-space: normal; font-size: 14px; color: #e53333;"><strong>数据查询语言(DQL)</strong></span>
@@ -70,6 +70,6 @@ rollback
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/300/  
 

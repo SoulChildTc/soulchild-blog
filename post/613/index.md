@@ -1,4 +1,4 @@
-# dcoker 手动制作kodexplorer镜像
+# Dcoker 手动制作kodexplorer镜像
 
 <!--more-->
 1.首先选择底层镜像centos6.9
@@ -83,6 +83,6 @@ nginx配置文件：
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/613/  
 

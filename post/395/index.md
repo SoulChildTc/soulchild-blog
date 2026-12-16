@@ -1,4 +1,4 @@
-# centos7 yum安装zabbix4.0
+# Centos7 Yum安装zabbix4.0
 
 <!--more-->
 <h3><span style="font-size: 12pt;"><strong><span style="color: #ff0000;">1.配置zabbix源</span></strong></span></h3>
@@ -89,6 +89,6 @@ http://10.0.0.62/zabbix/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/395/  
 

@@ -36,6 +36,6 @@ virsh start centos7
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/543/  
 

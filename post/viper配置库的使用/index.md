@@ -396,6 +396,6 @@ func main() {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/viper%E9%85%8D%E7%BD%AE%E5%BA%93%E7%9A%84%E4%BD%BF%E7%94%A8/  
 

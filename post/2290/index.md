@@ -1,4 +1,4 @@
-# ELK-logstash配置文件(二)
+# ELK-Logstash配置文件(二)
 
 <!--more-->
 ### logstash.yml
@@ -51,6 +51,6 @@ log4j2的相关配置
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2290/  
 

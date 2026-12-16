@@ -1,4 +1,4 @@
-# jira_confluence全量迁移
+# Jira_confluence全量迁移
 
 <!--more-->
 1.准备基础环境
@@ -173,6 +173,6 @@ sh /application/confluence/bin/start-confluence.sh
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2415/  
 

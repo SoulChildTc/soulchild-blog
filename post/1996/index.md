@@ -1,4 +1,4 @@
-# mysql查询语句
+# Mysql查询语句
 
 <!--more-->
 ```sql
@@ -154,6 +154,6 @@ select student.sex,round(avg(score.math),1),round(avg(score.english),1) from stu
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1996/  
 

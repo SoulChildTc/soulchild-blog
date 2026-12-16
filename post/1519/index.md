@@ -1,4 +1,4 @@
-# k8s之init容器
+# K8s之init容器
 
 <!--more-->
 init容器初始化不成功，主容器不会执行
@@ -57,6 +57,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1519/  
 

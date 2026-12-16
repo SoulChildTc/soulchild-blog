@@ -1,4 +1,4 @@
-# tcpdump-命令使用
+# Tcpdump-命令使用
 
 <!--more-->
 ### 参考地址: 
@@ -276,6 +276,6 @@ IP报头中有一位永远不会被合法应用程序设置，我们称之为"Ev
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2354/  
 

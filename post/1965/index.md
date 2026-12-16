@@ -1,4 +1,4 @@
-# prometheus-配置文件-scrape_configs、relabel_config等抓取相关配置(二)
+# Prometheus-配置文件-Scrape_configs、relabel_config等抓取相关配置(二)
 
 <!--more-->
 本篇主要介绍抓取指标相关配置：
@@ -337,6 +337,6 @@ container_id = docker://8bfaa038763215a732dea54ebe8bd8eeb48e2bed88c05f0ec52c00b2
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1965/  
 

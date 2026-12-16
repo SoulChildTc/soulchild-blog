@@ -18,6 +18,6 @@ SSL与数字证书（全五章）: https://www.soulchild.cn/ssltls/121534.html
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2361/  
 

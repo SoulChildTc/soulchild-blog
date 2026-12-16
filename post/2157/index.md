@@ -1,4 +1,4 @@
-# nginx map指令使用
+# Nginx Map指令使用
 
 <!--more-->
 语法:`map string $variable { ... }`
@@ -60,6 +60,6 @@ volatile
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2157/  
 

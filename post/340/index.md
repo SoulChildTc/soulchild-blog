@@ -1,4 +1,4 @@
-# mysql防止误操作,开启-U参数
+# Mysql防止误操作,开启-U参数
 
 <!--more-->
 [root@db01 ~]# mysql --help | grep "\-U"
@@ -34,6 +34,6 @@ ERROR 1175 (HY000): You are using safe update mode and you tried to update a tab
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/340/  
 

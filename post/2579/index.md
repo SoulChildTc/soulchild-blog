@@ -1,4 +1,4 @@
-# k8s 创建pod和deployment的流程
+# K8s 创建pod和deployment的流程
 
 <!--more-->
 ### 1、创建Pod流程
@@ -38,6 +38,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2579/  
 

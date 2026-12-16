@@ -1,4 +1,4 @@
-# nginx生产环境配置案例
+# Nginx生产环境配置案例
 
 <!--more-->
 原文链接：https://blog.csdn.net/ccschan/article/details/88095448
@@ -152,6 +152,6 @@ http {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1316/  
 

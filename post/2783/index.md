@@ -1,4 +1,4 @@
-# gitlab查找忘记的公钥
+# Gitlab查找忘记的公钥
 
 <!--more-->
 某定时任务提示gitlab账号被锁定,导致无法正常执行,猜测可能是由于人员离职,gitlab账号被禁用导致。私钥可以查看到,但是由于不知道公钥配置到哪个人的账户下了，所以需要查一下公钥配置在哪个用户上,但是gitlab上没有相关的功能，所以准备去数据库里查询一下
@@ -43,6 +43,6 @@ echo 'ssh-rsa AAAAxxx6xxxxxxxxx' | ssh-keygen -lf -
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2783/  
 

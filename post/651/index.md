@@ -1,4 +1,4 @@
-# docker-compose安装和常用命令并部署zabbix示例
+# Docker-Compose安装和常用命令并部署zabbix示例
 
 <!--more-->
 1.安装docker-compose,
@@ -147,6 +147,6 @@ docker-compose events --json nginx
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/651/  
 

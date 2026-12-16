@@ -229,6 +229,6 @@ IBM的研究中心对Docker的性能给了一份非常不错的性能报告（PD
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2418/  
 

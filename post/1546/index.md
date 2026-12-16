@@ -1,4 +1,4 @@
-# nginx配置限流
+# Nginx配置限流
 
 <!--more-->
 ## 三种实现方式：
@@ -100,6 +100,6 @@ ab -c 3 -n 10 http://192.168.2.210/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1546/  
 

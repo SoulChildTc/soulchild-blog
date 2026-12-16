@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-etcd高可用部署(四)
+# Kubernetes 1.20.7 二进制安装-Etcd高可用部署(四)
 
 <!--more-->
 ### 一、下载二进制包
@@ -266,6 +266,6 @@ ETCDCTL_API=3 etcdctl \
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2467/  
 

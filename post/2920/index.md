@@ -1,4 +1,4 @@
-# promql基本概念(一)
+# Promql基本概念(一)
 
 <!--more-->
 好久没发笔记了，发点存货(●ˇ∀ˇ●)
@@ -59,6 +59,6 @@ offset还可以指定负数，也就是将时间点偏移到未来，这个的�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2920/  
 

@@ -1,4 +1,4 @@
-# mysql-select多表连表查询(2)
+# Mysql-Select多表连表查询(2)
 
 <!--more-->
 <strong><span style="color: #ff0000;">首先创建三张表</span></strong>
@@ -172,6 +172,6 @@ mysql&gt; select student.Sno,student.Sname,course.Cname,course.Cno from student,
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/323/  
 

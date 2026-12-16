@@ -159,6 +159,6 @@ Pod 模板定义了一部分 PodSpec 的配置，默认附加到运行的pod中�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/tekton-operator%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%E8%AF%A6%E8%A7%A3/  
 

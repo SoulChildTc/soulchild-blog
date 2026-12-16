@@ -1,4 +1,4 @@
-# jenkins中env: node: No such file or directory
+# Jenkins中env: Node: No Such File or Directory
 
 <!--more-->
 两种方式解决：
@@ -35,6 +35,6 @@ ln -s /application/node-v14.2.0-linux-x64/bin/node /usr/sbin/node
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1628/  
 

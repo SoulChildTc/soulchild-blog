@@ -140,6 +140,6 @@ cp -r /data/backup/blog/2019-11-06_17-27-50/emlog/ /data/mysql/</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1049/  
 

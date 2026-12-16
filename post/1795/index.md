@@ -1,4 +1,4 @@
-# k8s 1.14.2 升级集群至1.15.12
+# K8s 1.14.2 升级集群至1.15.12
 
 <!--more-->
 ## master节点：
@@ -70,6 +70,6 @@ https://v1-15.docs.kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-u
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1795/  
 

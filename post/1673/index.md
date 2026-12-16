@@ -1,4 +1,4 @@
-# kafka常用基本操作
+# Kafka常用基本操作
 
 <!--more-->
 工具均在kafka安装目录中的bin目录下：
@@ -74,6 +74,6 @@ mytopic这个Topic举例解释:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1673/  
 

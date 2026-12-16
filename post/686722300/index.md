@@ -24,6 +24,6 @@ docker info | grep Proxy
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/686722300/  
 > 转载 URL: https://docs.docker.com/config/daemon/systemd/#httphttps-proxy

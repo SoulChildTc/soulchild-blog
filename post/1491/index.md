@@ -18,6 +18,6 @@ sudo /Applications/VMware\ Fusion.app/Contents/Library/vmnet-cli --start
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1491/  
 

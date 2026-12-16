@@ -1,4 +1,4 @@
-# java获取系统当前时间
+# Java获取系统当前时间
 
 <!--more-->
 代码：
@@ -25,6 +25,6 @@ java NowString
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2087/  
 

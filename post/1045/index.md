@@ -1,4 +1,4 @@
-# mysql修改密码和设置密码永不过期
+# Mysql修改密码和设置密码永不过期
 
 <!--more-->
 进入mysql命令行执行：
@@ -18,6 +18,6 @@ flush privileges;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1045/  
 

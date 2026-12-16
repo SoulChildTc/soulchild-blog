@@ -336,6 +336,6 @@ vault kv metadata get -format=json kv2/myapp/config
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/vault%E5%85%A5%E9%97%A8%E4%B8%80/  
 

@@ -1,4 +1,4 @@
-# zabbix4.0编译安装参数
+# Zabbix4.0编译安装参数
 
 <!--more-->
 官方文档：
@@ -140,6 +140,6 @@ Some influential environment variables:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1392/  
 

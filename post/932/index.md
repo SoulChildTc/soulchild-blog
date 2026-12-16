@@ -1,4 +1,4 @@
-# apache配置https和http跳转
+# Apache配置https和http跳转
 
 <!--more-->
 开启模块支持：
@@ -85,6 +85,6 @@ vim /usr/local/apache2/conf/extra/httpd-ssl.conf
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/932/  
 

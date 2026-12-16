@@ -1,4 +1,4 @@
-# docker中macvlan网络
+# Docker中macvlan网络
 
 <!--more-->
 实现不同宿主机中的容器通信
@@ -36,6 +36,6 @@ docker02：
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/666/  
 

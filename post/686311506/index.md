@@ -1,4 +1,4 @@
-# kubernetes 上运行 github 自托管 runner
+# Kubernetes 上运行 Github 自托管 Runner
 
 
 <!--more-->
@@ -276,6 +276,6 @@ helm install -n arc-runners k8s-mode-test . -f k8s.yaml
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/686311506/  
 

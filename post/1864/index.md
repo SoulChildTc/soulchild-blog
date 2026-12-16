@@ -1,4 +1,4 @@
-# python虚拟环境virtualenv安装使用
+# Python虚拟环境virtualenv安装使用
 
 <!--more-->
 安装
@@ -39,6 +39,6 @@ deactivate
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1864/  
 

@@ -1,4 +1,4 @@
-# prometheus监控kubernetes集群配置详解(七)
+# Prometheus监控kubernetes集群配置详解(七)
 
 <!--more-->
 `kubernetes_sd_config`通过发现k8s中各种对象的IP地址端口等信息,作为target来抓取。
@@ -255,6 +255,6 @@ scrape_configs:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2180/  
 

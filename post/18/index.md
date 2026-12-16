@@ -44,6 +44,6 @@ convert mbr      //将磁盘转换为MBR格式
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/18/  
 

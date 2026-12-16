@@ -1,4 +1,4 @@
-# apache配置反向代理和负载均衡
+# Apache配置反向代理和负载均衡
 
 <!--more-->
 &nbsp;
@@ -115,6 +115,6 @@ loadfactor=2可以实现，访问2次10.0.0.239，访问1次10.0.0.140按照这�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/941/  
 

@@ -1,4 +1,4 @@
-# nginx日志格式说明
+# Nginx日志格式说明
 
 <!--more-->
 官方文档：http://nginx.org/en/docs/http/ngx_http_log_module.html
@@ -63,6 +63,6 @@ flush:每5秒更新一次日志（写入）
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/227/  
 

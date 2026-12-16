@@ -1,4 +1,4 @@
-# Istio-virtualservice功能测试
+# Istio-Virtualservice功能测试
 
 <!--more-->
 ### http rewrite
@@ -105,6 +105,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2723/  
 

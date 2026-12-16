@@ -1,4 +1,4 @@
-# python-paramiko简单使用
+# Python-Paramiko简单使用
 
 <!--more-->
 ```python
@@ -44,6 +44,6 @@ import paramiko
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1991/  
 

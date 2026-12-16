@@ -116,6 +116,6 @@ kubectl debug myapp --copy-to=myapp-debug --set-image *=ubuntu
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/%E5%85%B3%E4%BA%8E%E4%B8%B4%E6%97%B6%E5%AE%B9%E5%99%A8%E4%B8%8Epod%E8%B0%83%E8%AF%95/  
 

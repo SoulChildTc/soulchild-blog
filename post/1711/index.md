@@ -1,4 +1,4 @@
-# fluentd配置文件语法(二)
+# Fluentd配置文件语法(二)
 
 <!--more-->
 原文链接：https://lintingbin2009.github.io/2018/05/01/fluentd%E8%AF%AD%E6%B3%95%E9%80%9F%E8%AE%B0/
@@ -262,6 +262,6 @@ hash 类型：该类型被解析成JSON对象。这种类型也支持缩写，�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1711/  
 

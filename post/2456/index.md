@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-规划(一)
+# Kubernetes 1.20.7 二进制安装-规划(一)
 
 <!--more-->
 ### 一、机器规划
@@ -32,6 +32,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2456/  
 

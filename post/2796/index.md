@@ -1,4 +1,4 @@
-# redash安装升级
+# Redash安装升级
 
 <!--more-->
 ### 安装
@@ -123,6 +123,6 @@ docker-compose up -d
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2796/  
 

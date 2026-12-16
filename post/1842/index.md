@@ -1,4 +1,4 @@
-# 断电导致generating rdsosreport.txt系统无法启动
+# 断电导致generating Rdsosreport.txt系统无法启动
 
 <!--more-->
 generating “/run/initramfs/rdsosreport.txt”
@@ -15,6 +15,6 @@ xfs_repair /dev/mapper/centos-root -L
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1842/  
 

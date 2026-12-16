@@ -1,4 +1,4 @@
-# ELK-logstash安装和简介(一)
+# ELK-Logstash安装和简介(一)
 
 <!--more-->
 ### 一、二进制安装
@@ -126,6 +126,6 @@ if EXPRESSION {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2286/  
 

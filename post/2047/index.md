@@ -1,4 +1,4 @@
-# django-模型元选项
+# Django-模型元选项
 
 <!--more-->
 https://docs.djangoproject.com/zh-hans/3.1/ref/models/options/
@@ -22,6 +22,6 @@ class AreaInfo(models.Model):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2047/  
 

@@ -1,4 +1,4 @@
-# django-模板基本操作
+# Django-模板基本操作
 
 <!--more-->
 ## 1.变量
@@ -103,6 +103,6 @@ return render(request, 'index.html', {'today': datetime.now()})
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2015/  
 

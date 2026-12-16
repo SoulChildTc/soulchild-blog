@@ -1,4 +1,4 @@
-# dockerfile指令详解
+# Dockerfile指令详解
 
 <!--more-->
 dockerfile指令：
@@ -79,6 +79,6 @@ docker run -d entrypoint:test hello
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/617/  
 

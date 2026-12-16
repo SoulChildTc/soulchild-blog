@@ -1,4 +1,4 @@
-# kube-prometheus安装部署(一)
+# Kube-Prometheus安装部署(一)
 
 <!--more-->
 ### 一、下载编排文件
@@ -176,6 +176,6 @@ grafana的默认账号密码是admin
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2613/  
 

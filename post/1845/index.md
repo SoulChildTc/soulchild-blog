@@ -1,4 +1,4 @@
-# redis主从复制和配置
+# Redis主从复制和配置
 
 <!--more-->
 ###1.安装redis
@@ -101,6 +101,6 @@ master释放缓冲区内存的时间，单位为秒。
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1845/  
 

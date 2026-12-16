@@ -1,4 +1,4 @@
-# python-lambda匿名函数
+# Python-Lambda匿名函数
 
 <!--more-->
 ## lambda匿名函数:
@@ -58,6 +58,6 @@ print(list(filter(lambda x: x > 12, ages)))
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1976/  
 

@@ -1,4 +1,4 @@
-# eureka-server单机部署
+# Eureka-Server单机部署
 
 <!--more-->
 ### 1.[源码下载](https://start.spring.io/#!type=maven-project&language=java&platformVersion=2.3.12.RELEASE&packaging=jar&jvmVersion=1.8&groupId=cn.soulchild&artifactId=eureka-server&name=eureka-server&description=eureka%20server%20test&packageName=cn.soulchild.eureka-server&dependencies=cloud-eureka-server)
@@ -50,6 +50,6 @@ java -jar target/eureka-server-0.0.1-SNAPSHOT.jar
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2441/  
 

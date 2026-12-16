@@ -1,4 +1,4 @@
-# agentgateway介绍
+# Agentgateway介绍
 
 
 <!--more-->
@@ -406,6 +406,6 @@ agentgateway 把这些都统一到一个二进制文件里，用一个配置文�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/agentgateway%E4%BB%8B%E7%BB%8D/  
 

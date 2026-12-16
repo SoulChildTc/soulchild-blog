@@ -1,4 +1,4 @@
-# iterm2恢复默认配置
+# Iterm2恢复默认配置
 
 <!--more-->
 defaults delete <span class="hljs-keyword">com</span><span class="hljs-preprocessor">.googlecode</span><span class="hljs-preprocessor">.iterm</span>2
@@ -6,6 +6,6 @@ defaults delete <span class="hljs-keyword">com</span><span class="hljs-preproces
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1239/  
 

@@ -1,4 +1,4 @@
-# jira&amp;confluence安装破解
+# Jira&amp;confluence安装破解
 
 <!--more-->
 jira: https://wiki.shileizcc.com/confluence/display/atlassian/Jire+install+8.11.0
@@ -7,6 +7,6 @@ confluence: https://wiki.shileizcc.com/confluence/display/atlassian/Confluence+i
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2072/  
 

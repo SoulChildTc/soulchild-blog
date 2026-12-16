@@ -23,6 +23,6 @@ openssl version
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/724896344/  
 > 转载 URL: https://blog.csdn.net/weixin_43824520/article/details/138282562

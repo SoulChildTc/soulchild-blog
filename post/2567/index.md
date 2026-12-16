@@ -1,4 +1,4 @@
-# vsphere web client 修改为中文
+# Vsphere Web Client 修改为中文
 
 <!--more-->
 https://vcsa.xxx.xxx/ui/?locale=zh_CN
@@ -10,6 +10,6 @@ https://vcsa.xxx.xxx/ui/?locale=zh_CN
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2567/  
 

@@ -1,4 +1,4 @@
-# alertmanager配置企业微信告警(六)
+# Alertmanager配置企业微信告警(六)
 
 <!--more-->
 ## 一、promethues告警配置:
@@ -105,6 +105,6 @@ receivers:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1604/  
 

@@ -1,4 +1,4 @@
-# centos7修改网卡名
+# Centos7修改网卡名
 
 <!--more-->
 主要参数：
@@ -40,6 +40,6 @@ net.ifnames=0 biosdevname=0</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/599/  
 

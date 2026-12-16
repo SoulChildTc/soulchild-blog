@@ -1,4 +1,4 @@
-# pipeline语法
+# Pipeline语法
 
 <!--more-->
 <span style="font-size: 14pt; color: #ff0000;"><strong>agent</strong></span>
@@ -380,6 +380,6 @@ pipeline {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1606/  
 

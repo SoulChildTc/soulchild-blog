@@ -1,4 +1,4 @@
-# nginx常用内置变量
+# Nginx常用内置变量
 
 <!--more-->
 &nbsp;
@@ -76,6 +76,6 @@ $request_filename：/var/www/html/test1/test2/test.php
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/829/  
 

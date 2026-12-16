@@ -1,4 +1,4 @@
-# tomcat 配置basic auth认证
+# Tomcat 配置basic Auth认证
 
 <!--more-->
 打开项目目录中的web.xml文件，并找到&lt;auth-constraint&gt;所在位置，修改角色名.
@@ -35,6 +35,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/479/  
 

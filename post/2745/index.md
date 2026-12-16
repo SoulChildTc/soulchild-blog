@@ -1,4 +1,4 @@
-# ip命令管理Network Namespace相关操作
+# Ip命令管理Network Namespace相关操作
 
 <!--more-->
 ### 一、基本命令
@@ -172,6 +172,6 @@ mkdir -p /etc/netns/ns4 && echo "nameserver 223.5.5.5" | tee -a /etc/netns/ns4/r
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2745/  
 

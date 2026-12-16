@@ -1,4 +1,4 @@
-# mysql5.5.32配置多实例
+# Mysql5.5.32配置多实例
 
 <!--more-->
 
@@ -179,6 +179,6 @@ find /data/ -type f -name mysql | xargs chmod +x
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/293/  
 

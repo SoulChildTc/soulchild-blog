@@ -1,4 +1,4 @@
-# git设置提交者信息
+# Git设置提交者信息
 
 <!--more-->
 git配置的三个级别
@@ -16,6 +16,6 @@ git config --local user.email '742899387@qq.com'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2712/  
 

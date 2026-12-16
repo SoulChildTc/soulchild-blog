@@ -57,6 +57,6 @@ virsh migrate --live --verbose centos7 qemu+ssh://10.0.0.12/system --unsafe</pre
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/589/  
 

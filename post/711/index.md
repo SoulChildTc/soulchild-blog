@@ -1,4 +1,4 @@
-# k8s-rc资源创建、滚动升级
+# K8s-Rc资源创建、滚动升级
 
 <!--more-->
 镜像需要提前准备好，registry:5000是本地私有仓库地址
@@ -101,6 +101,6 @@ kubectl edit svc myweb
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/711/  
 

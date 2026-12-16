@@ -1,4 +1,4 @@
-# k8s之Pod的liveness和readiness探针
+# K8s之Pod的liveness和readiness探针
 
 <!--more-->
 <span style="font-family: 'andale mono', monospace;">简单记录</span>
@@ -126,6 +126,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1512/  
 

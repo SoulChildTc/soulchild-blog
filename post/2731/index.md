@@ -1,4 +1,4 @@
-# ant design组件响应式换行
+# Ant Design组件响应式换行
 
 <!--more-->
 两种
@@ -44,6 +44,6 @@ return(
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2731/  
 

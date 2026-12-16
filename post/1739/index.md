@@ -1,4 +1,4 @@
-# fluentd缓冲区Buffer（五）
+# Fluentd缓冲区Buffer（五）
 
 <!--more-->
 buffer区块必须位于match区块内，指定如何对事件进行缓冲（避免对输出的目的地造成压力）。Fluentd内置了两种缓冲插件：<a href="https://docs.fluentd.org/v1.0/articles/buf_file">memory</a>、<a href="https://docs.fluentd.org/v1.0/articles/buf_memory">file</a>。
@@ -292,6 +292,6 @@ timekey_zone：默认本地时区，可以使用例如`+0800`或`Asia/Shanghai`
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1739/  
 

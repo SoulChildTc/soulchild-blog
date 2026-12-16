@@ -1,4 +1,4 @@
-# linux下静态路由修改命令
+# Linux下静态路由修改命令
 
 <!--more-->
 原文链接：https://www.jianshu.com/p/b52d1e41a461
@@ -62,6 +62,6 @@ any net 10.250.228.128 netmask 255.255.255.192 gw 10.250.228.129
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2204/  
 

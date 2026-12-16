@@ -1,4 +1,4 @@
-# awk命令使用
+# Awk命令使用
 
 <!--more-->
 原文链接：[http://www.ruanyifeng.com/blog/2018/11/awk.html](http://www.ruanyifeng.com/blog/2018/11/awk.html)
@@ -142,6 +142,6 @@ avg = total / 3 print "Average:",avg }' testfile
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2117/  
 

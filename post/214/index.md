@@ -1,4 +1,4 @@
-# curl命令简单使用
+# Curl命令简单使用
 
 <!--more-->
 &nbsp;
@@ -51,6 +51,6 @@ curl -s -w ' dns:%{time_namelookup}, conn:%{time_connect}, c-s_resp:%{time_start
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/214/  
 

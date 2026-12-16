@@ -1,4 +1,4 @@
-# redis哨兵模式+vip配置
+# Redis哨兵模式+vip配置
 
 <!--more-->
 ### 1.安装redis
@@ -201,6 +201,6 @@ systemctl enable redis-sentinel
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2425/  
 

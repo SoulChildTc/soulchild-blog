@@ -1,4 +1,4 @@
-# ELK-logstash配置fileter插件之date简单介绍(五)
+# ELK-Logstash配置fileter插件之date简单介绍(五)
 
 <!--more-->
 date过滤器用于解析字段中的日期，然后使用该日期或时间戳作为日志存储时间(@timestamp).也可以通过target选项自定义
@@ -64,6 +64,6 @@ date过滤器用于解析字段中的日期，然后使用该日期或时间戳�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2300/  
 

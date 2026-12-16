@@ -1,4 +1,4 @@
-# django-模板关闭html转义
+# Django-模板关闭html转义
 
 <!--more-->
 默认html转义是开启的，比如`<h1>ok<h1>`会被转成`&lt;h1&gt;ok&lt;/h1&gt;`。在网页中所见即所得
@@ -21,6 +21,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2019/  
 

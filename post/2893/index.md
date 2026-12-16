@@ -1,4 +1,4 @@
-# 关于为什么ssh-agent需要使用eval来运行
+# 关于为什么ssh-Agent需要使用eval来运行
 
 <!--more-->
 ### 执行测试
@@ -44,6 +44,6 @@ eval $(ssh-agent)
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2893/  
 

@@ -1,4 +1,4 @@
-# fluentd安装入门(一)
+# Fluentd安装入门(一)
 
 <!--more-->
 1.安装
@@ -21,6 +21,6 @@ tail /var/log/td-agent/td-agent.log</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1709/  
 

@@ -1,4 +1,4 @@
-# maven配置阿里云仓库加速
+# Maven配置阿里云仓库加速
 
 <!--more-->
 编辑conf/settings.xml
@@ -15,6 +15,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/488/  
 

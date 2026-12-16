@@ -1,4 +1,4 @@
-# vim配置方案
+# Vim配置方案
 
 <!--more-->
 效果
@@ -378,6 +378,6 @@ let g:UltiSnipsEditSplit="vertical"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2639/  
 

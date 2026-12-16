@@ -1,4 +1,4 @@
-# k8s查询dashboard的token
+# K8s查询dashboard的token
 
 <!--more-->
 #无yaml重启pod
@@ -14,6 +14,6 @@ kubectl describe secrets -n kube-system `kubectl get secret -n kube-system | awk
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1223/  
 

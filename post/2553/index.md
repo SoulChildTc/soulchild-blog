@@ -1,4 +1,4 @@
-# kubectl插件管理工具 krew安装
+# Kubectl插件管理工具 Krew安装
 
 <!--more-->
 bash & zsh一键安装
@@ -31,6 +31,6 @@ echo 'export PATH=$PATH:$HOME/.krew/bin' >> ~/.bashrc
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2553/  
 

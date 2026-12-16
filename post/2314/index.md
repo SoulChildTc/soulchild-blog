@@ -1,4 +1,4 @@
-# bind SOA配置说明
+# Bind SOA配置说明
 
 <!--more-->
 原文链接：https://blog.csdn.net/starxu85/article/details/3357652
@@ -41,6 +41,6 @@ root.ns1.abc.com.：管理员邮箱(`@`使用`.`代替),等同于root@ns1.abc.co
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2314/  
 

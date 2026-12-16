@@ -1,4 +1,4 @@
-# yum方式安装部署k8s集群
+# Yum方式安装部署k8s集群
 
 <!--more-->
 安装前准备：
@@ -190,6 +190,6 @@ systemctl restart docker</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/681/  
 

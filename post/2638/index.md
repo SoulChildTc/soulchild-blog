@@ -1,4 +1,4 @@
-# tekton-配置认证凭证
+# Tekton-配置认证凭证
 
 <!--more-->
 参考文档:
@@ -175,6 +175,6 @@ Host url2.com
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2638/  
 

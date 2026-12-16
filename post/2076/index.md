@@ -1,4 +1,4 @@
-# scrapy-环境安装+基本配置
+# Scrapy-环境安装+基本配置
 
 <!--more-->
 ## 1.安装
@@ -58,6 +58,6 @@ LOG_LEVEL = 'ERROR'
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2076/  
 

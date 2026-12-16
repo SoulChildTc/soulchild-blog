@@ -1,4 +1,4 @@
-# k8s 中pod的QoS
+# K8s 中pod的QoS
 
 <!--more-->
 官方文档: https://kubernetes.io/docs/tasks/configure-pod-container/quality-service-pod/
@@ -23,6 +23,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2611/  
 

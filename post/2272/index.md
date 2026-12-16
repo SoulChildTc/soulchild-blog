@@ -1,4 +1,4 @@
-# ELK-filebeat配置处理器(八)
+# ELK-Filebeat配置处理器(八)
 
 <!--more-->
 您可以在配置中定义processors,以便在事件发送到配置的output之前对其进行处理,比如删除，添加字段等等。
@@ -116,6 +116,6 @@ processors:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2272/  
 

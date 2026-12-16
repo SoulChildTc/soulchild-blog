@@ -282,6 +282,6 @@ ctr -n k8s.io tasks ls         # 运行中的 task，有 PID
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/796818587/  
 

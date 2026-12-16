@@ -1,4 +1,4 @@
-# fluentd格式化format（六）
+# Fluentd格式化format（六）
 
 <!--more-->
 format部分可以位于<match>或<filter>部分中。
@@ -119,6 +119,6 @@ json格式化插件将事件转换为json。默认情况下，json格式化程�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1752/  
 

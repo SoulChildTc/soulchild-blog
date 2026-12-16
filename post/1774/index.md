@@ -1,4 +1,4 @@
-# rabbitmq常用命令行(二)-rabbitmqctl
+# Rabbitmq常用命令行(二)-Rabbitmqctl
 
 <!--more-->
 官方文档：https://www.rabbitmq.com/rabbitmqctl.8.html
@@ -52,6 +52,6 @@ rabbitmqctl [-q] [-s] [-l] [-n node] [-t timeout] command [command_options]
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1774/  
 

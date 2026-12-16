@@ -1,4 +1,4 @@
-# alertmanager自定义告警模板(五)
+# Alertmanager自定义告警模板(五)
 
 <!--more-->
 ## 一、告警模板
@@ -232,6 +232,6 @@ kv数据相当于python里的字典，在模板中提供了一些方法可以操
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2168/  
 

@@ -1,4 +1,4 @@
-# elasticsearch开启basicauth认证
+# Elasticsearch开启basicauth认证
 
 <!--more-->
 ## 配置文件
@@ -27,6 +27,6 @@ http.port: 9200
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1990/  
 

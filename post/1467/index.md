@@ -1,4 +1,4 @@
-# python操作redis
+# Python操作redis
 
 <!--more-->
 1.安装redis模块
@@ -35,6 +35,6 @@ if __name__ == '__main__':
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1467/  
 

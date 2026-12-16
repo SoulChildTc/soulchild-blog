@@ -1,4 +1,4 @@
-# k8s 1.14.2 使用kubeadm给证书续期
+# K8s 1.14.2 使用kubeadm给证书续期
 
 <!--more-->
 参考：https://www.ancii.com/ahevxud6j/
@@ -70,6 +70,6 @@ cp /etc/kubernetes/admin.conf ~/.kube/config
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1558/  
 

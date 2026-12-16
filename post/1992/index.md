@@ -1,4 +1,4 @@
-# python-互斥锁死锁与递归锁
+# Python-互斥锁死锁与递归锁
 
 <!--more-->
 ```python
@@ -109,6 +109,6 @@ for i in range(4):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1992/  
 

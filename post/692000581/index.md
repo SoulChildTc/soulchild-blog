@@ -68,6 +68,6 @@ src->ip = 10.244.2.41
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/692000581/  
 

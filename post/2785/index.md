@@ -1,4 +1,4 @@
-# ubuntu使用kubeadm安装k8s1.23.1
+# Ubuntu使用kubeadm安装k8s1.23.1
 
 <!--more-->
 参考: 
@@ -135,6 +135,6 @@ kubectl apply -f calico.yaml
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2785/  
 

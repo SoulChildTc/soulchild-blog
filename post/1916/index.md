@@ -14,6 +14,6 @@ mvn install:install-file -Dfile=./aspose-words-16.8.0-jdk16.jar -DgroupId=com.as
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1916/  
 

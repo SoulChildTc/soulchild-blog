@@ -1,4 +1,4 @@
-# top命令快捷键
+# Top命令快捷键
 
 <!--more-->
 <pre class="line-numbers" data-start="1"><code class="language-bash">c： 显示完整的命令
@@ -33,6 +33,6 @@ W： 将当前设置写入~/.toprc文件，下次启动自动调用toprc文件�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/921/  
 

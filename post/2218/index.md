@@ -1,4 +1,4 @@
-# idrac连接报错-查看器已终止 原因：网络连接终端
+# Idrac连接报错-查看器已终止 原因：网络连接终端
 
 <!--more-->
 ## 方法1(可能无效). 进入win控制面板，进入java控制面板，勾选协议
@@ -15,6 +15,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2218/  
 

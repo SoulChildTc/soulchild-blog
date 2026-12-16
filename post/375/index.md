@@ -1,4 +1,4 @@
-# cp，mv等花括号用法
+# Cp，mv等花括号用法
 
 <!--more-->
 <span style="color: #ff0000;"><strong>格式：</strong></span>
@@ -40,6 +40,6 @@ mv {1,test}.txt
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/375/  
 

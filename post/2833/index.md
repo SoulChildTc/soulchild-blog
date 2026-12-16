@@ -1,4 +1,4 @@
-# gitlab-ci 上传镜像提示denied: access forbidden
+# Gitlab-Ci 上传镜像提示denied: Access Forbidden
 
 <!--more-->
 ### 问题描述:
@@ -45,6 +45,6 @@ build:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2833/  
 

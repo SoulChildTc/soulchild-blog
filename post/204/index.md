@@ -1,4 +1,4 @@
-# ssh密钥认证
+# Ssh密钥认证
 
 <!--more-->
 ~/.ssh/目录文件说明：
@@ -41,6 +41,6 @@ backup
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/204/  
 

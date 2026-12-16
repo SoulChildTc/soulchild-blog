@@ -1,4 +1,4 @@
-# php7.2编译安装
+# Php7.2编译安装
 
 <!--more-->
 ## 1.安装依赖包
@@ -80,6 +80,6 @@ WantedBy=multi-user.target
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/890/  
 

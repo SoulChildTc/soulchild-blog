@@ -1,4 +1,4 @@
-# kill信号
+# Kill信号
 
 <!--more-->
 <table border="1" width="800" cellspacing="1" cellpadding="1">
@@ -33,6 +33,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/823/  
 

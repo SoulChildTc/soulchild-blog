@@ -1,4 +1,4 @@
-# django-后台字段显示配置
+# Django-后台字段显示配置
 
 <!--more-->
 1. 配置应用下的admin.py
@@ -46,6 +46,6 @@ def __str__(self):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2026/  
 

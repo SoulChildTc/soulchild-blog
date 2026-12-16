@@ -1,4 +1,4 @@
-# ansible安装配置并简单使用
+# Ansible安装配置并简单使用
 
 <!--more-->
 使用ansible需要先配置密钥认证，可参考<a href="https://www.soulchild.cn/204.html">https://www.soulchild.cn/204.html</a>
@@ -46,6 +46,6 @@ ansible使用参数：
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/237/  
 

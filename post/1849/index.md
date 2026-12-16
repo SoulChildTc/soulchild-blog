@@ -1,4 +1,4 @@
-# redis哨兵模式vip
+# Redis哨兵模式vip
 
 <!--more-->
 ## 三个哨兵配置如下
@@ -71,6 +71,6 @@ ip a
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1849/  
 

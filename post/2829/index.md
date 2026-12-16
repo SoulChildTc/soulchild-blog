@@ -1,4 +1,4 @@
-# dble学习-基本配置和概念(一)
+# Dble学习-基本配置和概念(一)
 
 <!--more-->
 官方文档: https://actiontech.github.io/dble-docs-cn
@@ -136,6 +136,6 @@ dble集群配置,暂未了解
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2829/  
 

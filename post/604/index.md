@@ -1,4 +1,4 @@
-# docker配置国内镜像加速和信任仓库
+# Docker配置国内镜像加速和信任仓库
 
 <!--more-->
 中科大：https://docker.mirrors.ustc.edu.cn
@@ -42,6 +42,6 @@ systemctl reload docker
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/604/  
 

@@ -1,4 +1,4 @@
-# alpine缺少FontConfiguration报空指针
+# Alpine缺少FontConfiguration报空指针
 
 <!--more-->
 报错
@@ -28,6 +28,6 @@ RUN apk update && apk add ttf-dejavu tzdata && cp /usr/share/zoneinfo/Asia/Shang
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2086/  
 

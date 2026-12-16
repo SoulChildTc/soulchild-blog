@@ -1,4 +1,4 @@
-# k8s使用基于nfs的storage class
+# K8s使用基于nfs的storage Class
 
 <!--more-->
 ## 1.安装nfs服务（略）
@@ -221,6 +221,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1598/  
 

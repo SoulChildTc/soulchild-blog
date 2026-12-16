@@ -1,4 +1,4 @@
-# nginx添加请求头作为日志
+# Nginx添加请求头作为日志
 
 <!--more-->
 ** 在要收集的请求头前面加$http前缀即可 **
@@ -20,6 +20,6 @@ $http_referer
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2081/  
 

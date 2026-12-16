@@ -1,4 +1,4 @@
-# kill三人组
+# Kill三人组
 
 <!--more-->
 kill：根据进程号
@@ -10,6 +10,6 @@ killall：根据进程名
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1371/  
 

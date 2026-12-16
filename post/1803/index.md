@@ -1,4 +1,4 @@
-# helm模板开发入门(一)
+# Helm模板开发入门(一)
 
 <!--more-->
 ## chart包目录结构：
@@ -155,6 +155,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1803/  
 

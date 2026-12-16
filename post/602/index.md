@@ -1,4 +1,4 @@
-# docker常用命令和参数说明
+# Docker常用命令和参数说明
 
 <!--more-->
 ### 查询镜像
@@ -100,6 +100,6 @@ docker attach 容器ID或名字
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/602/  
 

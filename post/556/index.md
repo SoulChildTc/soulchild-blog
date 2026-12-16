@@ -1,4 +1,4 @@
-# KVM qemu-img常用命令
+# KVM Qemu-Img常用命令
 
 <!--more-->
 磁盘格式说明：
@@ -49,6 +49,6 @@ qemu-img convert -f vmdk -O qcow2 /data/web01.vmdk /data/web01.qcow2
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/556/  
 

@@ -1,4 +1,4 @@
-# logstash6.8.9安装和常用插件说明
+# Logstash6.8.9安装和常用插件说明
 
 <!--more-->
 安装：
@@ -58,6 +58,6 @@ kafka：输出到kafka中
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1689/  
 

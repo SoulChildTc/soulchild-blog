@@ -1,4 +1,4 @@
-# pgsql备份恢复
+# Pgsql备份恢复
 
 <!--more-->
 ## 备份
@@ -133,6 +133,6 @@ pg_restore -d test -t t1 ./test.tar
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1151/  
 

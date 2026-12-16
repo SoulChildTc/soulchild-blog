@@ -41,6 +41,6 @@ build:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/gitlab-ci%E4%BD%BF%E7%94%A8kaniko%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F/  
 

@@ -1,4 +1,4 @@
-# etcd备份
+# Etcd备份
 
 <!--more-->
 命令:
@@ -40,6 +40,6 @@ snapshot restore 202008131304.db
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1915/  
 

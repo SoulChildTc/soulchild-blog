@@ -1,4 +1,4 @@
-# mongodb一主一从一Arbiter复制集部署
+# Mongodb一主一从一Arbiter复制集部署
 
 <!--more-->
 安装mongodb
@@ -100,6 +100,6 @@ db.createUser(
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1294/  
 

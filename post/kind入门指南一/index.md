@@ -65,6 +65,6 @@ kind load image-archive /my-image-archive.tar
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/kind%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97%E4%B8%80/  
 

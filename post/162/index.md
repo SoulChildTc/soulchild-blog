@@ -1,4 +1,4 @@
-# scp简单使用
+# Scp简单使用
 
 <!--more-->
 scp (secure rcp)      不同机器之间传输       每次传输都是全量
@@ -30,6 +30,6 @@ scp -<span style="font-size: 14px;">P</span> 4588   root@172.16.1.31:/tmp/xx.t
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/162/  
 

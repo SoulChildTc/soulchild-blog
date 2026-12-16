@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-apiserver+nginx+keepalived(五) 
+# Kubernetes 1.20.7 二进制安装-Apiserver+nginx+keepalived(五) 
 
 <!--more-->
 ### 一、安装apiserver
@@ -742,6 +742,6 @@ systemctl enable keepalived
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2473/  
 

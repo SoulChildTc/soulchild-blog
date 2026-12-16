@@ -1,4 +1,4 @@
-# mysql-explain查看sql执行过程
+# Mysql-Explain查看sql执行过程
 
 <!--more-->
 <strong><span style="color: #ff0000;">在查询语句前加explain</span></strong>
@@ -85,6 +85,6 @@ Extra: Using where; Using index
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/327/  
 

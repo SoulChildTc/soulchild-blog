@@ -1,4 +1,4 @@
-# filebeat+logstash收集nginx日志
+# Filebeat+logstash收集nginx日志
 
 <!--more-->
 ### 一、nginx日志改造
@@ -126,6 +126,6 @@ output{
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2309/  
 

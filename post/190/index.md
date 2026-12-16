@@ -1,4 +1,4 @@
-# rsync基本使用
+# Rsync基本使用
 
 <!--more-->
 <span style="font-size: 12pt;">rsync注意：目录要求</span>
@@ -47,6 +47,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/190/  
 

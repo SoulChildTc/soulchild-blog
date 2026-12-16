@@ -1,4 +1,4 @@
-# mysql-删表以及更改表名
+# Mysql-删表以及更改表名
 
 <!--more-->
 更改表名
@@ -14,6 +14,6 @@ mysql&gt; drop table test_new;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/345/  
 

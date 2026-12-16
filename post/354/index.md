@@ -57,6 +57,6 @@ update wp_users set user_pass=md5("密码") where user_login='用户名';
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/354/  
 

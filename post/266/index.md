@@ -1,4 +1,4 @@
-# centos7-mysql5.7.20免安装版配置初始化
+# Centos7-Mysql5.7.20免安装版配置初始化
 
 <!--more-->
 
@@ -159,6 +159,6 @@ LimitNOFILE = 5000
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/266/  
 

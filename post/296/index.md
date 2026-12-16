@@ -1,4 +1,4 @@
-# mysql基础sql语句(2)
+# Mysql基础sql语句(2)
 
 <!--more-->
 <span style="color: #ff0000;">创建不同编码的数据库</span>
@@ -128,6 +128,6 @@ delete from mysql.user where user='soulchild' and host='localhost';
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/296/  
 

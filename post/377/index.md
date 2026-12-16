@@ -1,4 +1,4 @@
-# 跨域问题导致资源不能访问：No 'Access-Control-Allow-Origin' header is present on the requested resource.
+# 跨域问题导致资源不能访问：No 'Access-Control-Allow-Origin' Header Is Present on the Requested Resource.
 
 <!--more-->
 No 'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'xxxxx' is therefore not allowed access.
@@ -24,6 +24,6 @@ or
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/377/  
 

@@ -262,6 +262,6 @@ http://unix.stackexchange.com/questions/88840/atime-value-changing-only-once-aft
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2184/  
 

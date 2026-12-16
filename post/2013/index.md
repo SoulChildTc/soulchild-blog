@@ -1,4 +1,4 @@
-# django-url反向解析
+# Django-Url反向解析
 
 <!--more-->
 app_name和namespace介绍https://www.liujiangblog.com/course/django/136
@@ -83,6 +83,6 @@ def reverse_test(request):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2013/  
 

@@ -1,4 +1,4 @@
-# scrapy-命令行持久化数据到本地
+# Scrapy-命令行持久化数据到本地
 
 <!--more-->
 ```python
@@ -37,6 +37,6 @@ scrapy crawl first -o qs.csv
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2078/  
 

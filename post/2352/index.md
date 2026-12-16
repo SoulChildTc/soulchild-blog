@@ -1,4 +1,4 @@
-# linux-中文man手册
+# Linux-中文man手册
 
 <!--more-->
 项目地址: https://github.com/man-pages-zh/manpages-zh
@@ -15,6 +15,6 @@ export LANG=zh_CN.utf-8
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2352/  
 

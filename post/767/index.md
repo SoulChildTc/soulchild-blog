@@ -1,4 +1,4 @@
-# iptables的filter表常用操作
+# Iptables的filter表常用操作
 
 <!--more-->
 参数说明：
@@ -64,6 +64,6 @@ iptables -A INPUT -i lo -j ACCEPT
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/767/  
 

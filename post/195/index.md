@@ -1,4 +1,4 @@
-# rsync服务(守护进程模式)
+# Rsync服务(守护进程模式)
 
 <!--more-->
 **备份服务器搭建服务器端  backup**
@@ -134,6 +134,6 @@ chmod 600 /etc/rsync.password
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/195/  
 

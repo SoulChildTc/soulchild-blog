@@ -1,4 +1,4 @@
-# python-re模块常用方法
+# Python-Re模块常用方法
 
 <!--more-->
 ```python
@@ -79,6 +79,6 @@ print(p1.search(s2).groups())
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1984/  
 

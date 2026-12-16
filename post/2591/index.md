@@ -1,4 +1,4 @@
-# k8s 部署jenkins实现动态slave
+# K8s 部署jenkins实现动态slave
 
 <!--more-->
 ### 一、创建namespace
@@ -260,6 +260,6 @@ k get secret -n devops $(k get sa -n devops jenkins -o jsonpath={.secrets[0].nam
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2591/  
 

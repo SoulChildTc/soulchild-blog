@@ -1,4 +1,4 @@
-# ftp主动模式和被动模式的区别
+# Ftp主动模式和被动模式的区别
 
 <!--more-->
 原文:https://www.huaweicloud.com/zhishi/2006281029.html
@@ -29,6 +29,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2160/  
 

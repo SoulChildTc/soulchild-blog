@@ -1,4 +1,4 @@
-# nginx中rewrite的使用
+# Nginx中rewrite的使用
 
 <!--more-->
 <span style="color: #ff0000;"><strong>标记参数：</strong></span>
@@ -70,6 +70,6 @@ rewrite /(.*)\.html$ /?p=$1 last;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/243/  
 

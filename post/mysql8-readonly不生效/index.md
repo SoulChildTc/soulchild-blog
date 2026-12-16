@@ -1,4 +1,4 @@
-# Mysql8 readonly不生效
+# Mysql8 Readonly不生效
 
 
 <!--more-->
@@ -14,6 +14,6 @@ revoke CONNECTION_ADMIN on *.* from xxx;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/mysql8-readonly%E4%B8%8D%E7%94%9F%E6%95%88/  
 

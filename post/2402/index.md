@@ -1,4 +1,4 @@
-# openssl-配置文件学习
+# Openssl-配置文件学习
 
 <!--more-->
 参考文档:
@@ -151,6 +151,6 @@ emailAddress            = optional
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2402/  
 

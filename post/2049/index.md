@@ -1,4 +1,4 @@
-# django-自定义过滤器
+# Django-自定义过滤器
 
 <!--more-->
 官方文档: https://docs.djangoproject.com/zh-hans/3.1/howto/custom-template-tags/
@@ -57,6 +57,6 @@ lib/python3.6/site-packages/django/template/defaultfilters.py
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2049/  
 

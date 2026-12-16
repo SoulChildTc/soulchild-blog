@@ -1,4 +1,4 @@
-# apache2.4.39编译安装
+# Apache2.4.39编译安装
 
 <!--more-->
 ### 1. 安装依赖包
@@ -82,6 +82,6 @@ apachectl graceful-stop
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/903/  
 

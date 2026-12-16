@@ -1,4 +1,4 @@
-# war包方式部署jenkins，并设置为中文
+# War包方式部署jenkins，并设置为中文
 
 <!--more-->
 最新war包下载地址：
@@ -46,6 +46,6 @@ http://10.0.0.7:8080/jenkins
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/475/  
 

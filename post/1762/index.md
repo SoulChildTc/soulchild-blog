@@ -1,4 +1,4 @@
-# fluentd使用es插件作为输出
+# Fluentd使用es插件作为输出
 
 <!--more-->
 ##参数
@@ -78,6 +78,6 @@ ndex_name fluentd.${tag}.%Y%m%d
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1762/  
 

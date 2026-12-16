@@ -1,4 +1,4 @@
-# ELK-filebeat常规设置选项(五) 
+# ELK-Filebeat常规设置选项(五) 
 
 <!--more-->
 ## 一、全局选项
@@ -62,6 +62,6 @@ filebeat.config.modules:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2262/  
 

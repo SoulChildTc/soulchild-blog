@@ -827,6 +827,6 @@ uv 作为一个全面的 Python 包管理和项目管理工具，通过其出色
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/744723091/  
 

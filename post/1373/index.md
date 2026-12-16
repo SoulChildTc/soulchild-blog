@@ -1,4 +1,4 @@
-# pgsql9.4二进制安装
+# Pgsql9.4二进制安装
 
 <!--more-->
 下载二进制包：
@@ -133,6 +133,6 @@ WantedBy=multi-user.target
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1373/  
 

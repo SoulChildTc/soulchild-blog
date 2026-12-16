@@ -1,4 +1,4 @@
-# mysql-MySQL配置文件my.cnf的理解
+# Mysql-MySQL配置文件my.cnf的理解
 
 <!--more-->
 原文：https://www.cnblogs.com/langdashu/p/5889352.html
@@ -338,6 +338,6 @@ log-error=/var/log/mysql.log   #指定mysql错误日志路径
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/350/  
 

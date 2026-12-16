@@ -1,4 +1,4 @@
-# openssl-实现简单https服务快速测试证书
+# Openssl-实现简单https服务快速测试证书
 
 <!--more-->
 需要用到`openssl s_server`命令
@@ -12,6 +12,6 @@ openssl s_server -accept 443 -www -cert soulchild.com.crt -key soulchild.com.key
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2399/  
 

@@ -1,4 +1,4 @@
-# python-字符串基本操作
+# Python-字符串基本操作
 
 <!--more-->
 ### 1.查找
@@ -110,6 +110,6 @@ print('/'.join(s))
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1951/  
 

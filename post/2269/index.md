@@ -1,4 +1,4 @@
-# ELK-filebeat配置output(七)
+# ELK-Filebeat配置output(七)
 
 <!--more-->
 filebeat支持的output有很多种,这里介绍三种配置。`es`,`logstash`,`kafka`。
@@ -181,6 +181,6 @@ output.kafka:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2269/  
 

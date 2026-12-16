@@ -1,4 +1,4 @@
-# docker私有仓库harbor1.8.1安装部署
+# Docker私有仓库harbor1.8.1安装部署
 
 <!--more-->
 docker版本要求：17.06.0 或更高
@@ -49,6 +49,6 @@ database:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/675/  
 

@@ -1,4 +1,4 @@
-# java程序开启远程debug
+# Java程序开启远程debug
 
 <!--more-->
 启动时加入参数：
@@ -14,6 +14,6 @@ https://blog.csdn.net/mimica247706624/article/details/80991656
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1527/  
 

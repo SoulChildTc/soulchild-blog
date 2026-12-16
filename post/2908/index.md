@@ -1,4 +1,4 @@
-# flannel vxlan模式通信简读
+# Flannel Vxlan模式通信简读
 
 <!--more-->
 环境信息
@@ -23,6 +23,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2908/  
 

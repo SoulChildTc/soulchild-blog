@@ -1,4 +1,4 @@
-# mysql_secure_installation安全初始化
+# Mysql_secure_installation安全初始化
 
 <!--more-->
 /usr/bin/mysql_secure_installation
@@ -26,6 +26,6 @@ Reload privilege tables now? [Y/n] #刷新授权表
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/380/  
 

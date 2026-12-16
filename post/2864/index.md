@@ -1,4 +1,4 @@
-# kubectl创建pod
+# Kubectl创建pod
 
 <!--more-->
 备忘
@@ -9,6 +9,6 @@ k run python3-test -it --rm=true --restart=Never --image python:3.7-alpine3.16 -
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2864/  
 

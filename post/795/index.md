@@ -1,4 +1,4 @@
-# jenkins加速
+# Jenkins加速
 
 <!--more-->
 清华镜像加速地址：
@@ -16,6 +16,6 @@ https://mirrors.tuna.tsinghua.edu.cn/jenkins/updates/update-center.json
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/795/  
 

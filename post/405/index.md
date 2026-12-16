@@ -1,4 +1,4 @@
-# zabbix通过agent监控主机
+# Zabbix通过agent监控主机
 
 <!--more-->
 <h2><span style="font-size: 14pt;">服务端配置</span></h2>
@@ -59,6 +59,6 @@ systemctl enable zabbix-agent.service
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/405/  
 

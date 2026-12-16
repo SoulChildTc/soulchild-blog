@@ -1,4 +1,4 @@
-# docker中overlay网络
+# Docker中overlay网络
 
 <!--more-->
 环境：三台centos7都有docker
@@ -67,6 +67,6 @@ http://10.0.0.13:8500/ui/#/dc1/kv/docker/nodes/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/670/  
 

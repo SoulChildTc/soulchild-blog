@@ -1,4 +1,4 @@
-# k8s-node节点资源预留相关配置
+# K8s-Node节点资源预留相关配置
 
 <!--more-->
 原文链接: 
@@ -98,6 +98,6 @@ Scheduler会确保Node上所有的Pod Resource Request不超过NodeAllocatable�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2539/  
 

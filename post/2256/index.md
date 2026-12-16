@@ -1,4 +1,4 @@
-# ELK-filebeat配置多行解析(四)
+# ELK-Filebeat配置多行解析(四)
 
 <!--more-->
 Filebeat收集的文件可能包含跨越多行文本的消息。例如，Java堆栈。为了正确处理这些多行消息，需要在filebeat.yml文件中配置多行设置，以指定哪些行是单个消息的一部分.
@@ -79,6 +79,6 @@ https://www.elastic.co/guide/en/beats/filebeat/6.8/_examples_of_multiline_config
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2256/  
 

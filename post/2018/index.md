@@ -1,4 +1,4 @@
-# django-模板继承
+# Django-模板继承
 
 <!--more-->
 父模版
@@ -36,6 +36,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2018/  
 

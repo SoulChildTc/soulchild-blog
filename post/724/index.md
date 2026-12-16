@@ -1,4 +1,4 @@
-# k8s-deployment资源创建、升级、回滚
+# K8s-Deployment资源创建、升级、回滚
 
 <!--more-->
 1.创建资源（--record可以记录历史版本，方便回滚）
@@ -74,6 +74,6 @@ kubectl rollout undo deployment nginx-deployment --to-revision=2</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/724/  
 

@@ -1,4 +1,4 @@
-# yaml中|、|-、>的区别
+# Yaml中|、|-、>的区别
 
 <!--more-->
 `|`： 代表每一行的末尾都会添加一个换行符`\n`
@@ -8,6 +8,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1838/  
 

@@ -1,4 +1,4 @@
-# docker 部署私有仓库registry设置认证和一些常用仓库操作
+# Docker 部署私有仓库registry设置认证和一些常用仓库操作
 
 <!--more-->
 <span style="color: #333399;"><strong>1.生成认证文件</strong></span>
@@ -86,6 +86,6 @@ http://10.0.0.11:5000/v2/镜像名称/tags/list
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/642/  
 

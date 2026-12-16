@@ -1,4 +1,4 @@
-# rabbitmq3.6.5二进制安装
+# Rabbitmq3.6.5二进制安装
 
 <!--more-->
 ## 安装erlang-19.3环境
@@ -80,6 +80,6 @@ ip:15672，默认账号密码是guest
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1766/  
 

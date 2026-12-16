@@ -1,4 +1,4 @@
-# zabbix使用zabbix-java-gateway监控JVM
+# Zabbix使用zabbix-Java-Gateway监控JVM
 
 <!--more-->
 ## 一、编译安装zabbix-java-gateway
@@ -91,6 +91,6 @@ https://github.com/rodrigoluissilva/Zabbix-JMX-Tomcat-Extended-Template/tree/mas
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2138/  
 

@@ -1,4 +1,4 @@
-# python_类的内置方法
+# Python_类的内置方法
 
 <!--more-->
 1、 __str__和__repr__
@@ -16,6 +16,6 @@ __del__在对象销毁的时候被调用.
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1429/  
 

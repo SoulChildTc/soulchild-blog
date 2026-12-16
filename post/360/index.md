@@ -1,4 +1,4 @@
-# grep简单常用用法
+# Grep简单常用用法
 
 <!--more-->
 <h2><span style="color: #e53333; font-size: 12pt;"><strong>正则表达式</strong></span></h2>
@@ -111,6 +111,6 @@ Subsystem sftp /usr/libexec/openssh/sftp-<span style="color: #e53333;">server</s
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/360/  
 

@@ -1,4 +1,4 @@
-# openssl查看证书
+# Openssl查看证书
 
 <!--more-->
 ### 查看证书
@@ -15,6 +15,6 @@ echo | openssl s_client -servername xxx.com -connect soulchild.cn:443 2>/dev/nul
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2788/  
 

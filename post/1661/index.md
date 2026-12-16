@@ -1,4 +1,4 @@
-# zookeeper中不同角色的含义
+# Zookeeper中不同角色的含义
 
 <!--more-->
 Zookeeper集群主要角色有Server和client，其中，Server又分为Leader、Follower和Observer三个角色，每个角色的含义如下：
@@ -15,6 +15,6 @@ Zookeeper写的流程为：客户端Client首先和集群任意一个节点通�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1661/  
 

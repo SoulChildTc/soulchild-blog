@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-kubelet安装(十)
+# Kubernetes 1.20.7 二进制安装-Kubelet安装(十)
 
 <!--more-->
 ### 一、安装kubelet
@@ -355,6 +355,6 @@ systemctl enable kubelet
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2493/  
 

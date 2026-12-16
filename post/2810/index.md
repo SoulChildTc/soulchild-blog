@@ -1,4 +1,4 @@
-# traefik配置跨域策略
+# Traefik配置跨域策略
 
 <!--more-->
 ### 1.这里用到traefik的middleware,用于添加响应头
@@ -48,6 +48,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2810/  
 

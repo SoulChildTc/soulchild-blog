@@ -1,4 +1,4 @@
-# mysql tokudb引擎
+# Mysql Tokudb引擎
 
 <!--more-->
 # 安装文档
@@ -148,6 +148,6 @@ pid-file=/var/run/mysqld/mysqld.pid
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2791/  
 

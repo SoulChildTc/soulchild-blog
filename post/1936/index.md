@@ -1,4 +1,4 @@
-# mysqld_exporter部署
+# Mysqld_exporter部署
 
 <!--more-->
 #### 1.下载安装：
@@ -68,6 +68,6 @@ curl localhost:9104/metrics
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1936/  
 

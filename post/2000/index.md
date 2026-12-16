@@ -1,4 +1,4 @@
-# js-基本操作
+# Js-基本操作
 
 <!--more-->
 ## 基本数据类型：
@@ -79,6 +79,6 @@ function 函数名(c1,c2,c3){
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2000/  
 

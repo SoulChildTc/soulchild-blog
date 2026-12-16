@@ -1,4 +1,4 @@
-# helm模板开发-模板功能和管道(二)
+# Helm模板开发-模板功能和管道(二)
 
 <!--more-->
 ##模板函数
@@ -116,6 +116,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1804/  
 

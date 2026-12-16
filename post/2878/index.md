@@ -1,4 +1,4 @@
-# kubectl debug - 社区方案
+# Kubectl Debug - 社区方案
 
 <!--more-->
 github
@@ -135,6 +135,6 @@ verbosity : 0
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2878/  
 

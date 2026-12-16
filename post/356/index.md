@@ -1,4 +1,4 @@
-# linux系统日志文件
+# Linux系统日志文件
 
 <!--more-->
 secure：安全相关,主要是用户认证,如登录 、创建和删除账号 、sudo等
@@ -24,6 +24,6 @@ wtmp：正确登录的所有用户命令(who、w)，用last查(二进制日志�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/356/  
 

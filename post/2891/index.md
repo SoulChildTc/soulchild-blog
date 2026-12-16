@@ -1,4 +1,4 @@
-# gitlab ci 拉取代码出现hung up unexpectedly
+# Gitlab Ci 拉取代码出现hung Up Unexpectedly
 
 <!--more-->
 ```bash
@@ -18,6 +18,6 @@ yum install -y git236
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2891/  
 

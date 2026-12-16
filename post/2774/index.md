@@ -55,6 +55,6 @@ name随便输入，token输入我们获取的，然后就可以去dashboard中�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2774/  
 

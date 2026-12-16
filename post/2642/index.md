@@ -1,4 +1,4 @@
-# tekton-报错Taskrun more than one PersistentVolumeClaim is bound
+# Tekton-报错Taskrun More Than One PersistentVolumeClaim Is Bound
 
 <!--more-->
 在使用多个workspace并且使用不同的pvc时会出现这个报错。
@@ -17,6 +17,6 @@ https://github.com/tektoncd/pipeline/issues/3480
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2642/  
 

@@ -1,4 +1,4 @@
-# openssl-x509v3_config配置文件学习
+# Openssl-X509v3_config配置文件学习
 
 <!--more-->
 ###官方文档:
@@ -105,6 +105,6 @@ CN = My Name
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2410/  
 

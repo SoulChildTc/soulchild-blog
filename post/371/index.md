@@ -1,4 +1,4 @@
-# shell中$*和$@的区别
+# Shell中$*和$@的区别
 
 <!--more-->
 <span style="font-size: 12pt;">set 1 2 3</span>
@@ -25,6 +25,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/371/  
 

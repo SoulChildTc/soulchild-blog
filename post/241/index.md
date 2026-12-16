@@ -1,4 +1,4 @@
-# nginx  auth_basic简易登录认证
+# Nginx  Auth_basic简易登录认证
 
 <!--more-->
 安装htpasswd工具
@@ -51,6 +51,6 @@ nginx -s reload
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/241/  
 

@@ -1,4 +1,4 @@
-# nginx配置文件的location规则配置
+# Nginx配置文件的location规则配置
 
 <!--more-->
 官方文档：http://nginx.org/en/docs/http/ngx_http_core_module.html#location
@@ -64,6 +64,6 @@ deny all;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/220/  
 

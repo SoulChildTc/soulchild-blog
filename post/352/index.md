@@ -1,4 +1,4 @@
-# cacti-Incorrect file format 'syslog' ... LOCK TABLES
+# Cacti-Incorrect File Format 'Syslog' ... LOCK TABLES
 
 <!--more-->
 备份数据库时报错：Incorrect file format 'syslog' when using LOCK TABLES
@@ -26,6 +26,6 @@ REPAIR TABLE cacti.syslog_incoming USE_FRM;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/352/  
 

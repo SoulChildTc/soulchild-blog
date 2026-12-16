@@ -1,4 +1,4 @@
-# nginx配置Websocket反向代理
+# Nginx配置Websocket反向代理
 
 <!--more-->
 **要将客户机和服务器之间的连接从HTTP/1.1转换为WebSocket，需要使用HTTP/1.1中提供的协议交换机制。**
@@ -40,6 +40,6 @@ http {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1866/  
 

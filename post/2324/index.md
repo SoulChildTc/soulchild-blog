@@ -1,4 +1,4 @@
-# iptables基本介绍(一)
+# Iptables基本介绍(一)
 
 <!--more-->
 参考文章: 
@@ -43,6 +43,6 @@ iptables的基本概念
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2324/  
 

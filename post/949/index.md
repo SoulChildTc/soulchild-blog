@@ -1,4 +1,4 @@
-# apache三种工作模式prefork、work、event
+# Apache三种工作模式prefork、work、event
 
 <!--more-->
 <h1>prefork</h1>
@@ -162,6 +162,6 @@ event MPM在遇到某些不兼容的模块时，会失效，将会回退到worke
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/949/  
 

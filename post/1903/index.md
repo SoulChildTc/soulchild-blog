@@ -1,4 +1,4 @@
-# logrotate机制和原理
+# Logrotate机制和原理
 
 <!--more-->
 ### 原文链接：https://www.lightxue.com/how-logrotate-works
@@ -89,6 +89,6 @@ logrotate是个优秀的日志滚动工具，它是用蜂蜜，川贝，桔梗�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1903/  
 

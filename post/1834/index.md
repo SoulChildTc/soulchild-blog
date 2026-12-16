@@ -1,4 +1,4 @@
-# helm模板开发-访问文件(五)
+# Helm模板开发-访问文件(五)
 
 <!--more-->
 官方文档：https://v2.helm.sh/docs/chart_template_guide/#glob-patterns
@@ -101,6 +101,6 @@ data:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1834/  
 

@@ -1,4 +1,4 @@
-# docker自动启动容器
+# Docker自动启动容器
 
 <!--more-->
 启动新容器时
@@ -14,6 +14,6 @@ docker update <span class="hljs-comment">--restart=always</span>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/661/  
 

@@ -1,4 +1,4 @@
-# centos7-yum安装nginx
+# Centos7-Yum安装nginx
 
 <!--more-->
 <strong><span style="color: #e53333; font-size: 14px;">配置官方源</span></strong>
@@ -28,6 +28,6 @@ rpm -ql nginx
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/247/  
 

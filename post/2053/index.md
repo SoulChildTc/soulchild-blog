@@ -1,4 +1,4 @@
-# django-中间件
+# Django-中间件
 
 <!--more-->
 ## django1.x的使用方法
@@ -81,6 +81,6 @@ class TestMiddleware(MiddlewareMixin):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2053/  
 

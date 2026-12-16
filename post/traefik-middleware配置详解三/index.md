@@ -27,6 +27,6 @@ https://doc.traefik.io/traefik/middlewares/tcp/overview/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/traefik-middleware%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3%E4%B8%89/  
 

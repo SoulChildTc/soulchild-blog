@@ -1,4 +1,4 @@
-# zabbix4.0图形乱码或不显示文字
+# Zabbix4.0图形乱码或不显示文字
 
 <!--more-->
 /usr/share/zabbix/assets/fonts文件夹中发现里面没有字体，从windows拷贝一个到指定目录中即可，需要改名
@@ -14,6 +14,6 @@ graphfont.ttf
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/420/  
 

@@ -1,4 +1,4 @@
-# apache动态添加SSL编译模块，报错解决
+# Apache动态添加SSL编译模块，报错解决
 
 <!--more-->
 <span style="color: #ff0000; font-size: 14pt;"><strong>添加ssl模块举例</strong></span>
@@ -63,6 +63,6 @@ aapachectl graceful
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/895/  
 

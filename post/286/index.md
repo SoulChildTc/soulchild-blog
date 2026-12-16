@@ -1,4 +1,4 @@
-# mysql5.5.32源代码安装
+# Mysql5.5.32源代码安装
 
 <!--more-->
 mysql5.5.32源码包下载地址：
@@ -141,6 +141,6 @@ mysql&gt; drop database test;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/286/  
 

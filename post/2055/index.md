@@ -1,4 +1,4 @@
-# django-操作django-redis
+# Django-操作django-Redis
 
 <!--more-->
 中文文档：https://django-redis-chs.readthedocs.io/zh_CN/latest/
@@ -49,6 +49,6 @@ SESSION_CACHE_ALIAS = "default"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2055/  
 

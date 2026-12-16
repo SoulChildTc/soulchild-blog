@@ -1,4 +1,4 @@
-# mysql事务
+# Mysql事务
 
 <!--more-->
 ```sql
@@ -141,6 +141,6 @@ update account set balance = balance + 500 where id = 2;
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1997/  
 

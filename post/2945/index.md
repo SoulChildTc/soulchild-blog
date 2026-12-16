@@ -1,4 +1,4 @@
-# k8s serviceaccount创建后没有生成对应的secret
+# K8s Serviceaccount创建后没有生成对应的secret
 
 <!--more-->
 果然两天不看就跟不上了，我的集群版本是1.25.3，今天需要用token来做些事情，创建serviceAccount的时候发现没有生成secret，查了一下发现从1.24开始就不会自动生成secret了，[chanagelog在这里.](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.24.md#urgent-upgrade-notes)
@@ -32,6 +32,6 @@ type: kubernetes.io/service-account-token
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2945/  
 

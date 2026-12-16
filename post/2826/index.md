@@ -1,4 +1,4 @@
-# java Exception in thread main java.lang.AssertionError
+# Java Exception in Thread Main Java.lang.AssertionError
 
 <!--more-->
 使用maven编译的时候报错`Exception in thread "main" java.lang.AssertionError`，需要添加一个编译插件显示详细的错误信息
@@ -19,6 +19,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2826/  
 

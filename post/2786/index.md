@@ -1,4 +1,4 @@
-# grafana匿名登陆
+# Grafana匿名登陆
 
 <!--more-->
 https://grafana.com/docs/grafana/latest/auth/overview/#anonymous-authentication
@@ -21,6 +21,6 @@ org_role = Editor
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2786/  
 

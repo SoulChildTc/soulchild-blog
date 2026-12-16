@@ -1,4 +1,4 @@
-# k8s yaml参数
+# K8s Yaml参数
 
 <!--more-->
 https://www.cnblogs.com/linuxk/p/9578211.html
@@ -10,6 +10,6 @@ https://www.cnblogs.com/linuxk/p/9578211.html
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1369/  
 

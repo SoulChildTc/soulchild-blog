@@ -1,4 +1,4 @@
-# client-go调用exec向容器发送指令
+# Client-Go调用exec向容器发送指令
 
 <!--more-->
 kubectl exec源码实现: https://github.com/kubernetes/kubernetes/blob/release-1.25/staging/src/k8s.io/kubectl/pkg/cmd/exec/exec.go
@@ -114,6 +114,6 @@ require (
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2940/  
 

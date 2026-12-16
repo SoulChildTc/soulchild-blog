@@ -1,4 +1,4 @@
-# centos系统基础优化
+# Centos系统基础优化
 
 <!--more-->
 1.修改ssh
@@ -50,6 +50,6 @@ ntpdate ntp1.aliyun.com &amp;&gt;/dev/null
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/759/  
 

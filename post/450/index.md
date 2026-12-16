@@ -1,4 +1,4 @@
-# nginx配置https(SSL)访问
+# Nginx配置https(SSL)访问
 
 <!--more-->
 1.申请证书
@@ -46,6 +46,6 @@ rewrite ^(.*)$ https://$host$1 permanent; #把http的域名请求转成https
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/450/  
 

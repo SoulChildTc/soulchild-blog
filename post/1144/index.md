@@ -1,4 +1,4 @@
-# mysql ERROR 1129 (HY000): Host 'xxxx' is blocked because of many connect
+# Mysql ERROR 1129 (HY000): Host 'Xxxx' Is Blocked Because of Many Connect
 
 <!--more-->
 参考链接：http://blog.itpub.net/21374452/viewspace-2155266/
@@ -37,6 +37,6 @@ max_connect_errors = 1000</code></pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1144/  
 

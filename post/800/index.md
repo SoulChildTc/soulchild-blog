@@ -1,4 +1,4 @@
-# apache配置文件常用配置项说明
+# Apache配置文件常用配置项说明
 
 <!--more-->
 ## httpd.conf文件
@@ -116,6 +116,6 @@ HostnameLookups Off
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/800/  
 

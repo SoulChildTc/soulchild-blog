@@ -1,4 +1,4 @@
-# 配置ack的nas storageclass
+# 配置ack的nas Storageclass
 
 <!--more-->
 主要是备忘,前提要有alicloud-nas-controller
@@ -40,6 +40,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2854/  
 

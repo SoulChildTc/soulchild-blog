@@ -1,4 +1,4 @@
-# 使用xtrabackup报错Can't locate DigestMD5.pm in 。。。。。。。BEGIN failed--compilation aborted at - line 693.
+# 使用xtrabackup报错Can't Locate DigestMD5.pm in 。。。。。。。BEGIN Failed--Compilation Aborted at - Line 693.
 
 <!--more-->
 报错：
@@ -16,6 +16,6 @@ yum -y install perl-Digest-MD5
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1063/  
 

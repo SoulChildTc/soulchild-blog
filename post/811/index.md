@@ -1,4 +1,4 @@
-# gitlab发送邮件测试
+# Gitlab发送邮件测试
 
 <!--more-->
 <pre class="line-numbers" data-start="1"><code class="language-bash">vim /etc/gitlab/gitlab.rb
@@ -25,6 +25,6 @@ irb(main):001:0&gt; Notify.test_email('xxxx@qq.com', 'Message Subject', 'Message
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/811/  
 

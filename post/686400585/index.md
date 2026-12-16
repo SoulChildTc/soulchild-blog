@@ -1,4 +1,4 @@
-# Ingress Nginx Controller ingress-class-by-name 参数
+# Ingress Nginx Controller Ingress-Class-by-Name 参数
 
 
 <!--more-->
@@ -57,6 +57,6 @@ google + chatgpt了很久也没明白是什么意思, 网上也基本搜不到, 
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/686400585/  
 

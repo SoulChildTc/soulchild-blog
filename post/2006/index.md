@@ -1,4 +1,4 @@
-# js-事件
+# Js-事件
 
 <!--more-->
 ## 1. 基本事件
@@ -248,6 +248,6 @@ onclick和attachEvent只能的到冒泡阶段
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2006/  
 

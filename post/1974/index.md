@@ -1,4 +1,4 @@
-# python-三元表达式、列表字典集合推导式、生成器表达式
+# Python-三元表达式、列表字典集合推导式、生成器表达式
 
 <!--more-->
 ## 1.三元表达式:
@@ -63,6 +63,6 @@ print(nums)
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1974/  
 

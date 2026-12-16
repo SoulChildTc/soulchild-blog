@@ -1,4 +1,4 @@
-# k8s rbac创建一个User并赋予他指定的权限
+# K8s Rbac创建一个User并赋予他指定的权限
 
 <!--more-->
 ### 前言
@@ -110,6 +110,6 @@ k get pod --context soulchild
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2585/  
 

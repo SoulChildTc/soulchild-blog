@@ -1,4 +1,4 @@
-# yum安装ffmpeg
+# Yum安装ffmpeg
 
 <!--more-->
 ```bash
@@ -11,6 +11,6 @@ ffmpeg -version
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2565/  
 

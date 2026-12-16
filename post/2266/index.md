@@ -1,4 +1,4 @@
-# ELK-filebeat队列简介(六) 
+# ELK-Filebeat队列简介(六) 
 
 <!--more-->
 事件被发送前会被存储到内部队列中，队列负责缓冲事件，并将其组合成可由output使用的批处理。output将使用批量操作在一个事务中发送一批事件。
@@ -32,6 +32,6 @@ queue.mem:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2266/  
 

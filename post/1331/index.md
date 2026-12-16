@@ -1,4 +1,4 @@
-# sonarqube记录
+# Sonarqube记录
 
 <!--more-->
 1.安装mysql5.7
@@ -89,6 +89,6 @@ sonar-scanner \
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1331/  
 

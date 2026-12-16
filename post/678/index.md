@@ -1,4 +1,4 @@
-# docker升级新版本yum方式
+# Docker升级新版本yum方式
 
 <!--more-->
 1.删除旧版本
@@ -30,6 +30,6 @@ systemctl enable docker</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/678/  
 

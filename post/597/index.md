@@ -1,4 +1,4 @@
-# yum安装docker
+# Yum安装docker
 
 <!--more-->
 docker-ce: docker社区版
@@ -22,6 +22,6 @@ systemctl start docker</pre>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/597/  
 

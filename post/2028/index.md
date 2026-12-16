@@ -1,4 +1,4 @@
-# django3.1使用pymysql报错  mysqlclient 1.4.0 or newer is required; you have 0.10.1.
+# Django3.1使用pymysql报错  Mysqlclient 1.4.0 or Newer Is Required; You Have 0.10.1.
 
 <!--more-->
 raise ImproperlyConfigured('mysqlclient 1.4.0 or newer is required; you have %s.' % Database.__version__)
@@ -16,6 +16,6 @@ pymysql.version_info = (1, 4, 13, "final", 0)
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2028/  
 

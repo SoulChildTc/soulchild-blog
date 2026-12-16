@@ -1,4 +1,4 @@
-# mysql  all privileges权限
+# Mysql  All Privileges权限
 
 <!--more-->
 <h2><strong><span style="color: #ff0000;">all privileges权限列表</span></strong></h2>
@@ -26,6 +26,6 @@ TRIGGER<span style="white-space: normal;">==&gt;触发器</span>
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/302/  
 

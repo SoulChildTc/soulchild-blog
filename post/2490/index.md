@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-kube-scheduler(八)
+# Kubernetes 1.20.7 二进制安装-Kube-Scheduler(八)
 
 <!--more-->
 ### 一、安装controller-manager
@@ -113,6 +113,6 @@ kube-scheduler   master01_c7c38b21-3d32-4a25-b2ae-a7dde7b6c240   11m
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2490/  
 

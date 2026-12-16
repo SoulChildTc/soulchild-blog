@@ -1,4 +1,4 @@
-# nginx反向代理加斜杠和不加斜杠的问题
+# Nginx反向代理加斜杠和不加斜杠的问题
 
 <!--more-->
 nginx反向代理的时候加`/`和不加`/`区别很大，情况也有很多种，容易忘记记混，这里记录一些情况
@@ -72,6 +72,6 @@ nginx反向代理的时候加`/`和不加`/`区别很大，情况也有很多种
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2326/  
 

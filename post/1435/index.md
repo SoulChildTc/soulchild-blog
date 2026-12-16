@@ -1,4 +1,4 @@
-# linux登陆提示信息
+# Linux登陆提示信息
 
 <!--more-->
 <span style="font-family: tahoma, arial, helvetica, sans-serif;">1、<strong>/etc/issue</strong> 本地登录前的显示</span>
@@ -27,6 +27,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1435/  
 

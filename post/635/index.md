@@ -1,4 +1,4 @@
-# docker中容器之间的通信之--link
+# Docker中容器之间的通信之--Link
 
 <!--more-->
 通过--link可以实现单向别名访问.
@@ -44,6 +44,6 @@ round-trip min/avg/max = 0.118/0.138/0.158 ms
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/635/  
 

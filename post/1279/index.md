@@ -1,4 +1,4 @@
-# mongodb3.6二进制安装
+# Mongodb3.6二进制安装
 
 <!--more-->
 下载地址：
@@ -135,6 +135,6 @@ mongod -f conf/mongo.conf --shutdown
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1279/  
 

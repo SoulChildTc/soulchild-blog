@@ -1,4 +1,4 @@
-# django-模型自定义模型管理器
+# Django-模型自定义模型管理器
 
 <!--more-->
 1.在models.py中添加一个类
@@ -60,6 +60,6 @@ class BookInfo(models.Model):
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2045/  
 

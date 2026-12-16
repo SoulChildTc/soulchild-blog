@@ -1,4 +1,4 @@
-# django-模型查询函数F&amp;Q对象,多条件查询
+# Django-模型查询函数F&amp;Q对象,多条件查询
 
 <!--more-->
 ## Q对象`~`、`&`、`|`查询
@@ -54,6 +54,6 @@ BookInfo.objects.filter(bread__gt=F('bcomment')*2)
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2040/  
 

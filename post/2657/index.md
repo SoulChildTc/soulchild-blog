@@ -1,4 +1,4 @@
-# Istio1.9 安装-operator方式
+# Istio1.9 安装-Operator方式
 
 <!--more-->
 ### 前言
@@ -81,6 +81,6 @@ k label namespace default istio-injection=enabled
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2657/  
 

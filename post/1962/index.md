@@ -1,4 +1,4 @@
-# prometheus-二进制部署
+# Prometheus-二进制部署
 
 <!--more-->
 ### 1.解压
@@ -65,6 +65,6 @@ prometheus --config.file="/etc/prometheus/prometheus.yml"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1962/  
 

@@ -1,4 +1,4 @@
-# shell颜色
+# Shell颜色
 
 <!--more-->
 ```bash
@@ -40,6 +40,6 @@ export PS1="\[\e[37m\][\[\e[32m\]\u\[\e[37m\]@MBP \[\e[36m\]\W\[\e[0m\]]\\$ "
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1523/  
 

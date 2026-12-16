@@ -1,4 +1,4 @@
-# k8s亲和性调度
+# K8s亲和性调度
 
 <!--more-->
 ## 亲和性调度可以基于：
@@ -194,6 +194,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1651/  
 

@@ -1,4 +1,4 @@
-# node_exporter部署
+# Node_exporter部署
 
 <!--more-->
 
@@ -56,6 +56,6 @@ systemctl enable node_exporter.service
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1935/  
 

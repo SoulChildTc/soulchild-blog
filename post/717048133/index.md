@@ -111,6 +111,6 @@ pyenv virtualenv-delete env1 # -f 参数不进行提示确认删除
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/717048133/  
 

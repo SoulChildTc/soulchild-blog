@@ -1,4 +1,4 @@
-# kubernetes pipeline Jenkinsfile模板
+# Kubernetes Pipeline Jenkinsfile模板
 
 <!--more-->
 mvn
@@ -253,6 +253,6 @@ pipeline{
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2195/  
 

@@ -1,4 +1,4 @@
-# mongodb权限
+# Mongodb权限
 
 <!--more-->
 1.用户权限说明
@@ -56,6 +56,6 @@ db.createUser({user:’root’,pwd:’zuchezaixian’,roles:[{role:’root’,db
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1221/  
 

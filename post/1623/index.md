@@ -1,4 +1,4 @@
-# groovy逻辑和循环语句
+# Groovy逻辑和循环语句
 
 <!--more-->
 <h3><strong><span style="color: #ff0000;">if判断：</span></strong></h3>
@@ -25,6 +25,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1623/  
 

@@ -1,4 +1,4 @@
-# nginx状态码模块配置信息说明
+# Nginx状态码模块配置信息说明
 
 <!--more-->
 #状态码模块
@@ -89,6 +89,6 @@ The current number of idle client connections waiting for a request.
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/223/  
 

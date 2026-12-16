@@ -1,4 +1,4 @@
-# ELK-logstash配置管道input(三)
+# ELK-Logstash配置管道input(三)
 
 <!--more-->
 所有input插件均支持的参数
@@ -98,6 +98,6 @@ output {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2288/  
 

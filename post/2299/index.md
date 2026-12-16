@@ -1,4 +1,4 @@
-# ELK-logstash配置fileter插件之grok(四)
+# ELK-Logstash配置fileter插件之grok(四)
 
 <!--more-->
 grok插件可以使用正则将非结构化的日志，解析成结构化日志。并且还可以使用内部预定义的正则。
@@ -244,6 +244,6 @@ filter {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2299/  
 

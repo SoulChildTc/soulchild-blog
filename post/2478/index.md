@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-kubectl客户端配置以及kubeconfig说明(六)
+# Kubernetes 1.20.7 二进制安装-Kubectl客户端配置以及kubeconfig说明(六)
 
 <!--more-->
 官方文档:
@@ -114,6 +114,6 @@ kubectl get svc
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2478/  
 

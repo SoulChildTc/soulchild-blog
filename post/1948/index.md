@@ -1,4 +1,4 @@
-# python-切片
+# Python-切片
 
 <!--more-->
 拿字符串举例：
@@ -25,6 +25,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1948/  
 

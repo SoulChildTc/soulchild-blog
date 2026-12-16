@@ -1,4 +1,4 @@
-# hadoop3.2.1伪分布式模式安装
+# Hadoop3.2.1伪分布式模式安装
 
 <!--more-->
 ### 1.安装jdk：
@@ -101,6 +101,6 @@ cat output/*
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1876/  
 

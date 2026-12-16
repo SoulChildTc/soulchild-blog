@@ -1,4 +1,4 @@
-# zsh安装配置
+# Zsh安装配置
 
 <!--more-->
 ## 安装oh-my-zsh
@@ -24,6 +24,6 @@ PROMPT="%(?:%{$fg_bold[green]%} [em..] ➜ :%{$fg_bold[red]%} [em..] ➜ )"
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2717/  
 

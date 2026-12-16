@@ -1,4 +1,4 @@
-# jeesns部署
+# Jeesns部署
 
 <!--more-->
 下载jeesns：
@@ -47,6 +47,6 @@ cp ./jeesns-web/target/jeesns-web.war /application/tomcat/webapps/jeesns.war
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/493/  
 

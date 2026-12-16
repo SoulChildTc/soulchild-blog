@@ -1,4 +1,4 @@
-# mysql MHA部署配置
+# Mysql MHA部署配置
 
 <!--more-->
 ### 一、机器规划
@@ -443,6 +443,6 @@ nohup masterha_manager --conf=/etc/mha/app1.conf --ignore_last_failover &> /var/
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2568/  
 

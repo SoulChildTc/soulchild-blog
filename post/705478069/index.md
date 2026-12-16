@@ -56,6 +56,6 @@ tailscale up --advertise-routes=192.168.124.0/24
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/705478069/  
 

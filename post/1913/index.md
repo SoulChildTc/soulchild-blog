@@ -1,4 +1,4 @@
-# git clone 时使用了 --depth 后，如何再重新拉取全部的历史
+# Git Clone 时使用了 --Depth 后，如何再重新拉取全部的历史
 
 <!--more-->
 原文链接：https://mozillazg.com/2016/01/git-revert-depth-1.html
@@ -15,6 +15,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1913/  
 

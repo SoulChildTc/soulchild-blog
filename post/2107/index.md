@@ -1,4 +1,4 @@
-# nfs挂载问题
+# Nfs挂载问题
 
 <!--more-->
 新分区：`/sdb1`
@@ -30,6 +30,6 @@ nfs配置文件/etc/exports
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2107/  
 

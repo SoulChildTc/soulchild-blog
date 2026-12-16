@@ -1,4 +1,4 @@
-# argocd Unable to connect SSH repository: ssh: handshake failed: knownhosts: key is unknown
+# Argocd Unable to Connect SSH Repository: Ssh: Handshake Failed: Knownhosts: Key Is Unknown
 
 <!--more-->
 解决方法: 
@@ -12,6 +12,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2714/  
 

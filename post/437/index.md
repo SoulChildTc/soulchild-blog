@@ -1,4 +1,4 @@
-# zabbix自定义报警内容
+# Zabbix自定义报警内容
 
 <!--more-->
 官方参考文档：<a href="https://www.zabbix.com/documentation/4.0/zh/manual/appendix/macros/supported_by_location">https://www.zabbix.com/documentation/4.0/zh/manual/appendix/macros/supported_by_location</a>
@@ -52,6 +52,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/437/  
 

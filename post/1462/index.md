@@ -1,4 +1,4 @@
-# k8s使用env控制容器环境变量
+# K8s使用env控制容器环境变量
 
 <!--more-->
 修改配置文件
@@ -13,6 +13,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1462/  
 

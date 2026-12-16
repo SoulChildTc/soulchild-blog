@@ -17,6 +17,6 @@ https://www.pwabuilder.com/reportcard?site=https://soulchild.cn
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/pwa%E5%9C%A8%E7%BA%BF%E5%B7%A5%E5%85%B7%E7%BD%91%E7%AB%99/  
 

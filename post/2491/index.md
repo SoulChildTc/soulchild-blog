@@ -1,4 +1,4 @@
-# kubernetes 1.20.7 二进制安装-Docker安装配置(九) 
+# Kubernetes 1.20.7 二进制安装-Docker安装配置(九) 
 
 <!--more-->
 一、配置docker yum源
@@ -39,6 +39,6 @@ systemctl enable docker
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2491/  
 

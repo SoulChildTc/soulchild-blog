@@ -1,4 +1,4 @@
-# fluentd通用参数（三）
+# Fluentd通用参数（三）
 
 <!--more-->
 一些通用参数可用于所有（或部分）Fluentd插件。
@@ -72,6 +72,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1717/  
 

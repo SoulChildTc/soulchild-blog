@@ -1,4 +1,4 @@
-# tekton学习-task资源对象(二)
+# Tekton学习-Task资源对象(二)
 
 <!--more-->
 ## 概述
@@ -293,6 +293,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2627/  
 

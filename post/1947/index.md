@@ -1,4 +1,4 @@
-# python-位运算
+# Python-位运算
 
 <!--more-->
 先简单说一些概念：
@@ -111,6 +111,6 @@ a    =    0000 1111    =   15
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1947/  
 

@@ -1,4 +1,4 @@
-# git使用其他分支替换master分支
+# Git使用其他分支替换master分支
 
 <!--more-->
 -s ours
@@ -29,6 +29,6 @@ git push origin master
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1340/  
 

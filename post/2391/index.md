@@ -1,4 +1,4 @@
-# openssl-创建CA、生成密钥、颁发、吊销证书等
+# Openssl-创建CA、生成密钥、颁发、吊销证书等
 
 <!--more-->
 ### 一、常用子命令
@@ -153,6 +153,6 @@ openssl x509 -in certs/soulchild.com.crt -text -noout | grep -A 2 extensions
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2391/  
 

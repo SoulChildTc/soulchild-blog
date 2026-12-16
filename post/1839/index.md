@@ -1,4 +1,4 @@
-# helm模板开发-hooks(七)
+# Helm模板开发-Hooks(七)
 
 <!--more-->
 Helm提供了一种hook机制，以允许chart开发人员在release的生命周期的某些时间进行干预。例如，您可以使用hook执行以下操作：
@@ -148,6 +148,6 @@ hook资源已经存在的一个常见原因是，在以前的install/upgrade中�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1839/  
 

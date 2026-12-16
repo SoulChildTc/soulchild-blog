@@ -1,4 +1,4 @@
-# keepalived+nginx高可用服务部署
+# Keepalived+nginx高可用服务部署
 
 <!--more-->
 高可用：实现自动切换主备服务器
@@ -159,6 +159,6 @@ vrrp_instance nginx {
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/249/  
 

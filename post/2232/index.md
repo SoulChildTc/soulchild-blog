@@ -1,4 +1,4 @@
-# mac osx修改mac地址和管理路由表的方法
+# Mac Osx修改mac地址和管理路由表的方法
 
 <!--more-->
 原文：http://www.huilog.com/?p=660
@@ -21,6 +21,6 @@ sudo route add 10.0.1.0/24 10.200.22.254 其它网段指定网关
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2232/  
 

@@ -1,4 +1,4 @@
-# mysql-中文乱码设置字符集编码
+# Mysql-中文乱码设置字符集编码
 
 <!--more-->
 <strong><span style="color: #ff0000;">查看库、表、字段的字符集</span></strong>
@@ -63,6 +63,6 @@ or
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/347/  
 

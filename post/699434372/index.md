@@ -1,4 +1,4 @@
-# K8s configmap很乱
+# K8s Configmap很乱
 
 
 <!--more-->
@@ -47,6 +47,6 @@ kubectl strip-cm -n kube-system filebeat-config -f
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/699434372/  
 

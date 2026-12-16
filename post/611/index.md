@@ -1,4 +1,4 @@
-# docker volume挂载数据卷,实现数据持久化
+# Docker Volume挂载数据卷,实现数据持久化
 
 <!--more-->
 查看当前卷
@@ -31,6 +31,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/611/  
 

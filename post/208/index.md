@@ -10,6 +10,6 @@ IP(独立IP)：指独立IP数。00:00-24:00内相同IP地址之被计算一次(�
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/208/  
 

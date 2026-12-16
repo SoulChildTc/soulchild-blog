@@ -1,4 +1,4 @@
-# xargs命令使用
+# Xargs命令使用
 
 <!--more-->
 参考链接：http://www.ruanyifeng.com/blog/2019/08/xargs-tutorial.html
@@ -106,6 +106,6 @@ one two three
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2110/  
 

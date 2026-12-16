@@ -1,4 +1,4 @@
-# selenium入门
+# Selenium入门
 
 <!--more-->
 ## 一、下载配置driver
@@ -53,6 +53,6 @@ driver.execute_script("document.getElementById('stss').click()")
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2085/  
 

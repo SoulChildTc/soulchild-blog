@@ -227,6 +227,6 @@ for i in {1..100};do curl -s http://nginx-istio.ops.cn:32629 ;done | sort | uniq
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2654/  
 

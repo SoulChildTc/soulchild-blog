@@ -1,4 +1,4 @@
-# k8s dashboard terminal源码分析
+# K8s Dashboard Terminal源码分析
 
 <!--more-->
 ### 源码位置
@@ -282,6 +282,6 @@ func startProcess(k8sClient kubernetes.Interface, cfg *rest.Config, request *res
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2950/  
 

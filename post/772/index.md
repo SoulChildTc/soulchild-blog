@@ -1,4 +1,4 @@
-# ansible配置文件参数参考
+# Ansible配置文件参数参考
 
 <!--more-->
 /etc/ansible/ansible.cfg
@@ -68,6 +68,6 @@ host_key_checking= False  跳过ssh首次连接提示验证部分，False表示
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/772/  
 

@@ -1,4 +1,4 @@
-# fluentd收集nginx日志并输出到kafka
+# Fluentd收集nginx日志并输出到kafka
 
 <!--more-->
 [官方文档](https://docs.fluentd.org/filter/record_transformer)
@@ -37,6 +37,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1886/  
 

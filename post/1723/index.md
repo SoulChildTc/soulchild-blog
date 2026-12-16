@@ -1,4 +1,4 @@
-# fluentd数据解析Parse（四）
+# Fluentd数据解析Parse（四）
 
 <!--more-->
 官方文档：https://docs.fluentd.org/configuration/parse-section
@@ -95,6 +95,6 @@ json转换：`{"field1":"type", "field2":"type", "field3":"type:option", "field4
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1723/  
 

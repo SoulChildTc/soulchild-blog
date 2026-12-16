@@ -1,4 +1,4 @@
-# pgsql9.4.25源码安装
+# Pgsql9.4.25源码安装
 
 <!--more-->
 安装：
@@ -70,6 +70,6 @@ WantedBy=multi-user.target
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1852/  
 

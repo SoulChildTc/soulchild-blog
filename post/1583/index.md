@@ -1,4 +1,4 @@
-# k8s中ingress-nginx的使用
+# K8s中ingress-Nginx的使用
 
 <!--more-->
 1.部署ingress-nginx-controller
@@ -199,6 +199,6 @@ spec:
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1583/  
 

@@ -1,4 +1,4 @@
-# maven命令编译常用参数
+# Maven命令编译常用参数
 
 <!--more-->
 <span style="font-family: terminal, monaco, monospace;">参数说明：</span>
@@ -34,6 +34,6 @@ mvn clean package -U -pl xxx-service/xxxx -am -T 2C -Dmaven.compile.fork=tru
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1417/  
 

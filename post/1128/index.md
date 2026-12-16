@@ -1,4 +1,4 @@
-# 后台执行命令，ctrl + z、jobs、bg、fg
+# 后台执行命令，ctrl + Z、jobs、bg、fg
 
 <!--more-->
 ctrl + z
@@ -28,6 +28,6 @@ fg
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1128/  
 

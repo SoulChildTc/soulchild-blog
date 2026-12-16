@@ -1,4 +1,4 @@
-# git commit
+# Git Commit
 
 <!--more-->
 feat：新功能（feature）
@@ -13,6 +13,6 @@ chore：构建过程或辅助工具的变动
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2737/  
 

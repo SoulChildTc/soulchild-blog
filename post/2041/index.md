@@ -1,4 +1,4 @@
-# django-模型聚合函数
+# Django-模型聚合函数
 
 <!--more-->
 官方文档: https://docs.djangoproject.com/zh-hans/3.1/topics/db/aggregation/
@@ -41,6 +41,6 @@ BookInfo.objects.filter(is_delete=0).aggregate(nums=Count('id'))
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2041/  
 

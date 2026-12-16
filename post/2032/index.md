@@ -1,4 +1,4 @@
-# django-模型查询函数
+# Django-模型查询函数
 
 <!--more-->
 通过模型类.objects属性可以调用如下函数
@@ -97,6 +97,6 @@ BookInfo.objects.filter(id__gt=2).order_by('id')  # 先查找id>2的记录，然
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2032/  
 

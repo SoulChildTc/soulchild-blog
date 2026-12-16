@@ -1,4 +1,4 @@
-# nginx负载均衡proxy_next_upstream
+# Nginx负载均衡proxy_next_upstream
 
 <!--more-->
 官方文档：
@@ -36,6 +36,6 @@ http://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_next_upstream
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/856/  
 

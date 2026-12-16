@@ -1,4 +1,4 @@
-# ansible常用模块的简单使用
+# Ansible常用模块的简单使用
 
 <!--more-->
 <strong><span style="font-size: 14px; color: #e53333;"><span style="color: #000000; font-size: 16px;">ansible模块使用官方文档：</span><a href="https://docs.ansible.com/ansible/latest/modules/list_of_all_modules.html" target="_blank" rel="noopener">https://docs.ansible.com/ansible/latest/modules/list_of_all_modules.html</a>
@@ -187,6 +187,6 @@ user:指定指定用户，默认为root
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/239/  
 

@@ -1,4 +1,4 @@
-# django-模型类常用字段类型
+# Django-模型类常用字段类型
 
 <!--more-->
 https://docs.djangoproject.com/zh-hans/3.1/ref/models/fields/#field-options
@@ -78,6 +78,6 @@ https://docs.djangoproject.com/zh-hans/3.1/ref/models/fields/#field-options
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/2029/  
 

@@ -1,4 +1,4 @@
-# python-re正则修饰符
+# Python-Re正则修饰符
 
 <!--more-->
 常用的标志位:
@@ -47,6 +47,6 @@ s3 = """00 74
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1986/  
 

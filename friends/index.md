@@ -9,6 +9,6 @@
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: Anonymous  
 > URL: https://www.soulchild.cn/friends/  
 

@@ -1,4 +1,4 @@
-# logstash配置(一)
+# Logstash配置(一)
 
 <!--more-->
 1.命令行运行一个简单的输入输出
@@ -68,6 +68,6 @@ output{
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1695/  
 

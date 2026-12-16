@@ -1,4 +1,4 @@
-# gitlab提交代码自动触发jenkins pipeline
+# Gitlab提交代码自动触发jenkins Pipeline
 
 <!--more-->
 1.配置jenkins（需要先安装Generic Webhook Trigger插件）
@@ -94,6 +94,6 @@ pipeline{
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/1636/  
 

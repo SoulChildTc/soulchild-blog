@@ -1,4 +1,4 @@
-# nginx配置文件说明
+# Nginx配置文件说明
 
 <!--more-->
 [root@web01 nginx]# egrep -v '^$|#' conf/nginx.conf.default
@@ -28,6 +28,6 @@ root   html; # 在此目录找50x.html
 
 ---
 
-> 作者: [SoulChild](https://www.soulchild.cn)  
+> 作者: SoulChild  
 > URL: https://www.soulchild.cn/post/212/  
 
